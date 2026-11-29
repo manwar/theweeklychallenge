@@ -1206,6 +1206,8 @@ As you know, `The Weekly Challenge`, primarily focus on **Perl** and **Raku**. D
 
 ##### **Roger Bell_West** shared solution to [**Task #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-401/roger-bell-west/typst/ch-1.typ) in **Typst**.
 
+##### **Simon Green** shared solutions to [**Task #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-401/sgreen/python/ch-1.py) and [**Task #2**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-401/sgreen/python/ch-2.py) in **Python**.
+
 ___
 ## [The Weekly Challenge - 400](/blog/perl-weekly-challenge-400) {#400}
 <br>
