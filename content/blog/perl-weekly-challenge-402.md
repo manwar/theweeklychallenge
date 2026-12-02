@@ -151,7 +151,7 @@ Last `5 weeks` mainstream contribution stats. Thank you `Team PWC`  for your sup
 |&nbsp;&nbsp; `398` &nbsp;&nbsp;|&nbsp;&nbsp; 44 &nbsp;&nbsp;|&nbsp;&nbsp; 22 &nbsp;&nbsp;|&nbsp;&nbsp; 16 &nbsp;&nbsp;|
 |&nbsp;&nbsp; `399` &nbsp;&nbsp;|&nbsp;&nbsp; 33 &nbsp;&nbsp;|&nbsp;&nbsp; 16 &nbsp;&nbsp;|&nbsp;&nbsp; 11 &nbsp;&nbsp;|
 |&nbsp;&nbsp; `400` &nbsp;&nbsp;|&nbsp;&nbsp; 36 &nbsp;&nbsp;|&nbsp;&nbsp; 20 &nbsp;&nbsp;|&nbsp;&nbsp; 11 &nbsp;&nbsp;|
-|&nbsp;&nbsp; `401` &nbsp;&nbsp;|&nbsp;&nbsp; 30 &nbsp;&nbsp;|&nbsp;&nbsp; 17 &nbsp;&nbsp;|&nbsp;&nbsp; 11 &nbsp;&nbsp;|
+|&nbsp;&nbsp; `401` &nbsp;&nbsp;|&nbsp;&nbsp; 32 &nbsp;&nbsp;|&nbsp;&nbsp; 17 &nbsp;&nbsp;|&nbsp;&nbsp; 11 &nbsp;&nbsp;|
 ***
 
 <br>
@@ -269,6 +269,11 @@ Write a script that to convert the given string into its uppercase hexadecimal r
 
     Hex equivalent: 1002 => IOO2
     Mostly valid characters (1, 0, 0), but fails because of a single '2'.
+
+#### Example 5
+
+    Input: $expr = "68719476735"
+    Output: "FFFFFFFFF"
 
 ## Task 2: Circular String Rotations {#TASK2}
 ##### **Submitted by:** [Mohammad Sajid Anwar](https://manwar.org)
