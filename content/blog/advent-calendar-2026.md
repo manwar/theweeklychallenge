@@ -1,6 +1,6 @@
 ---
 title: "Advent Calendar 2026"
-date: 2026-12-01T00:00:00+00:00
+date: 2026-12-02T00:00:00+00:00
 description: "Advent Calendar 2026."
 type: post
 image: images/blog/advent-calendar-2026.jpg
@@ -22,7 +22,7 @@ The advent calendar gives us the opportunity to reflect on what we have achieved
 | | | | | | | |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | `MON`<br> |  `TUE`<br> | `WED`<br> |  `THU`<br>| `FRI`<br>|  `SAT`<br> |  `SUN`<br> |
-| <br><br><br> | [![Day 1](/images/blog/2026-12-01.jpg "Thousand Seperator and Mountain Array by Jaldhar H. Vyas")](/blog/advent-calendar-2026-12-01)[**`1`**](/blog/advent-calendar-2026-12-01) | ![Day 2](/images/blog/2026-12-02.jpg)**`2`** | ![Day 3](/images/blog/2026-12-03.jpg)**`3`** | ![Day 4](/images/blog/2026-12-04.jpg)**`4`** | ![Day 5](/images/blog/2026-12-05.jpg)**`5`** | ![Day 6](/images/blog/2026-12-06.jpg)**`6`** |
+| <br><br><br> | [![Day 1](/images/blog/2026-12-01.jpg "Thousand Seperator and Mountain Array by Jaldhar H. Vyas")](/blog/advent-calendar-2026-12-01)[**`1`**](/blog/advent-calendar-2026-12-01) | [![Day 2](/images/blog/2026-12-02.jpg "Kolakoski Wins by Roger Bell_West")](/blog/advent-calendar-2026-12-02)[**`2`**](/blog/advent-calendar-2026-12-02) | ![Day 3](/images/blog/2026-12-03.jpg)**`3`** | ![Day 4](/images/blog/2026-12-04.jpg)**`4`** | ![Day 5](/images/blog/2026-12-05.jpg)**`5`** | ![Day 6](/images/blog/2026-12-06.jpg)**`6`** |
 | ![Day 7](/images/blog/2026-12-07.jpg)**`7`** | ![Day 8](/images/blog/2026-12-08.jpg)**`8`** | ![Day 9](/images/blog/2026-12-09.jpg)**`9`** | ![Day 10](/images/blog/2026-12-10.jpg)**`10`** | ![Day 11](/images/blog/2026-12-11.jpg)**`11`** | ![Day 12](/images/blog/2026-12-12.jpg)**`12`** | ![Day 13](/images/blog/2026-12-13.jpg)**`13`** |
 | ![Day 14](/images/blog/2026-12-14.jpg)**`14`** | ![Day 15](/images/blog/2026-12-15.jpg)**`15`** | ![Day 16](/images/blog/2026-12-16.jpg)**`16`** | ![Day 17](/images/blog/2026-12-17.jpg)**`17`** | ![Day 18](/images/blog/2026-12-18.jpg)**`18`** | ![Day 19](/images/blog/2026-12-19.jpg)**`19`** | ![Day 20](/images/blog/2026-12-20.jpg)**`20`** |
 | ![Day 21](/images/blog/2026-12-21.jpg)**`21`** | ![Day 22](/images/blog/2026-12-22.jpg)**`22`** | ![Day 23](/images/blog/2026-12-23.jpg)**`23`** | ![Day 24](/images/blog/2026-12-24.jpg)**`24`** | ![Day 25](/images/blog/2026-12-25.jpg)**`25`** | <br><br><br><br><br>**`26`**<br> | <br><br><br><br><br>**`27`**<br> |

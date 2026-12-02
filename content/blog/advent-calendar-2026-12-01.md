@@ -9,7 +9,7 @@ tags: ["Perl", "Raku"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; **Day 1** &nbsp; |
+### | &nbsp; **Day 1** &nbsp; | &nbsp; [**Day 2**](/blog/advent-calendar-2026-12-02) &nbsp; |
 ***
 
 The gift is presented by `Jaldhar H. Vyas`. Today he is talking about his solution to [**The Weekly Challenge - 355**](/blog/perl-weekly-challenge-355). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://www.braincells.com/perl/2026/01/perl_weekly_challenge_week_355.html).
