@@ -9,7 +9,7 @@ tags: ["Rust", "Raku"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 1**](/blog/advent-calendar-2026-12-01) &nbsp; | &nbsp; **Day 2** &nbsp; |
+### | &nbsp; [**Day 1**](/blog/advent-calendar-2026-12-01) &nbsp; | &nbsp; **Day 2** &nbsp; | &nbsp; [**Day 3**](/blog/advent-calendar-2026-12-03) &nbsp; |
 ***
 
 The gift is presented by `Roger Bell_West`. Today he is talking about his solution to [**The Weekly Challenge - 356**](/blog/perl-weekly-challenge-356). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://blog.firedrake.org/archive/2026/01/The_Weekly_Challenge_356__Kolakoski_Wins.html).
