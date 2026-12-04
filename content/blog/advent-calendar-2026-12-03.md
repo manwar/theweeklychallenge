@@ -9,7 +9,7 @@ tags: ["Raku"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 2**](/blog/advent-calendar-2026-12-02) &nbsp; | &nbsp; **Day 3** &nbsp; |
+### | &nbsp; [**Day 2**](/blog/advent-calendar-2026-12-02) &nbsp; | &nbsp; **Day 3** &nbsp; | &nbsp; [**Day 4**](/blog/advent-calendar-2026-12-04) &nbsp; |
 ***
 
 The gift is presented by `Arne Sommer`. Today he is talking about his solution to [**The Weekly Challenge - 358**](/blog/perl-weekly-challenge-358). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://raku-musings.com/stringed-max.html).
