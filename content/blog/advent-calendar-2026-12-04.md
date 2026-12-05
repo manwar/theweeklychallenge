@@ -9,7 +9,7 @@ tags: ["Perl", "J"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 3**](/blog/advent-calendar-2026-12-03) &nbsp; | &nbsp; **Day 4** &nbsp; |
+### | &nbsp; [**Day 3**](/blog/advent-calendar-2026-12-03) &nbsp; | &nbsp; **Day 4** &nbsp; | &nbsp; [**Day 5**](/blog/advent-calendar-2026-12-05) &nbsp; |
 ***
 
 The gift is presented by `Jorg Sommrey`. Today he is talking about his solution to [**The Weekly Challenge - 360**](/blog/perl-weekly-challenge-360). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://github.sommrey.de/the-bears-den/2026/03/13/ch-360.html).
