@@ -9,7 +9,7 @@ tags: ["Perl", "Python"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 4**](/blog/advent-calendar-2026-12-04) &nbsp; | &nbsp; **Day 5** &nbsp; |
+### | &nbsp; [**Day 4**](/blog/advent-calendar-2026-12-04) &nbsp; | &nbsp; **Day 5** &nbsp; | &nbsp; [**Day 6**](/blog/advent-calendar-2026-12-06) &nbsp; |
 ***
 
 The gift is presented by `Lubos Kolouch`. Today he is talking about his solution to [**The Weekly Challenge - 361**](/blog/perl-weekly-challenge-361). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://kolouch.net/perlweeklychallenge/blog-361.html).
