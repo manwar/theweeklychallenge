@@ -16,7 +16,7 @@ The gift is presented by `Bob Lied`. Today he is talking about his solution to [
 
 ***
 
-## PWC 362 Echo Chamber
+## Echo Chamber
 
 The musical accompaniment must obviously be **Pink Floyd**'s [**Echoes**](https://www.youtube.com/watch?v=KBca3xf-j3o).
 
