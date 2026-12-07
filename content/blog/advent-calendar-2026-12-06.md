@@ -1,6 +1,6 @@
 ---
 title: "Advent Calendar - December 6, 2026"
-date: 2026-12-06T00:00:00+00:00
+date: 2026-12-07T00:00:00+00:00
 description: "Advent Calendar - December 6, 2026."
 type: post
 image: images/blog/2026-12-06.jpg
@@ -9,14 +9,14 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 5**](/blog/advent-calendar-2026-12-05) &nbsp; | &nbsp; **Day 6** &nbsp; |
+### | &nbsp; [**Day 5**](/blog/advent-calendar-2026-12-05) &nbsp; | &nbsp; **Day 6** &nbsp; | &nbsp; [**Day 7**](/blog/advent-calendar-2026-12-07) &nbsp; |
 ***
 
 The gift is presented by `Bob Lied`. Today he is talking about his solution to [**The Weekly Challenge - 362**](/blog/perl-weekly-challenge-362). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://dev.to/boblied/pwc-362-echo-chamber-1dn1).
 
 ***
 
-## Echo Chamber
+## PWC 362 Echo Chamber
 
 The musical accompaniment must obviously be **Pink Floyd**'s [**Echoes**](https://www.youtube.com/watch?v=KBca3xf-j3o).
 
