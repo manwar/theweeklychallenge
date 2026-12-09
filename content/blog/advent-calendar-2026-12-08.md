@@ -9,7 +9,7 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 7**](/blog/advent-calendar-2026-12-07) &nbsp; | &nbsp; **Day 8** &nbsp; |
+### | &nbsp; [**Day 7**](/blog/advent-calendar-2026-12-07) &nbsp; | &nbsp; **Day 8** &nbsp; | &nbsp; [**Day 9**](/blog/advent-calendar-2026-12-09) &nbsp; |
 ***
 
 The gift is presented by `Peter Campbell Smith`. Today he is talking about his solution to [**The Weekly Challenge - 364**](/blog/perl-weekly-challenge-364). This is re-produced for `Advent Calendar 2026` from the original [**post**](http://campbellsmiths.f9.co.uk:55503/challenge/364).
