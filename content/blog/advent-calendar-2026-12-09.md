@@ -9,7 +9,7 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 8**](/blog/advent-calendar-2026-12-08) &nbsp; | &nbsp; **Day 9** &nbsp; |
+### | &nbsp; [**Day 8**](/blog/advent-calendar-2026-12-08) &nbsp; | &nbsp; **Day 9** &nbsp; | &nbsp; [**Day 10**](/blog/advent-calendar-2026-12-10) &nbsp; |
 ***
 
 The gift is presented by `Marc Perry`. Today he is talking about his solution to [**The Weekly Challenge - 365**](/blog/perl-weekly-challenge-365). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://awesomepowerofgenetics.blogspot.com/2026_03_15_archive.html).
