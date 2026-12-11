@@ -9,7 +9,7 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 9**](/blog/advent-calendar-2026-12-09) &nbsp; | &nbsp; **Day 10** &nbsp; |
+### | &nbsp; [**Day 9**](/blog/advent-calendar-2026-12-09) &nbsp; | &nbsp; **Day 10** &nbsp; | &nbsp; [**Day 11**](/blog/advent-calendar-2026-12-11) &nbsp; |
 ***
 
 The gift is presented by `Reinier Maliepaard`. Today he is talking about his solution to [**The Weekly Challenge - 366**](/blog/perl-weekly-challenge-366). This is re-produced for `Advent Calendar 2026` from the original [**post 1**](https://reiniermaliepaard.nl/pwc/index.php?id=pwc366-1) and [**post 2**](https://reiniermaliepaard.nl/pwc/index.php?id=pwc366-2).
