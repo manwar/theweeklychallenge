@@ -9,10 +9,10 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 10**](/blog/advent-calendar-2026-12-10) &nbsp; | &nbsp; **Day 11** &nbsp; |
+### | &nbsp; [**Day 10**](/blog/advent-calendar-2026-12-10) &nbsp; | &nbsp; **Day 11** &nbsp; | &nbsp; [**Day 12**](/blog/advent-calendar-2026-12-12) &nbsp; |
 ***
 
-The gift is presented by `W. Luis Mochan`. Today he is talking about his solution to [**The Weekly Challenge - 367**](/blog/perl-weekly-challenge-367). This is re-produced for `Advent Calendar 2026` from the original [**post 1**](https://wlmb.github.io/2026/03/30/PWC367/).
+The gift is presented by `W. Luis Mochan`. Today he is talking about his solution to [**The Weekly Challenge - 367**](/blog/perl-weekly-challenge-367). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://wlmb.github.io/2026/03/30/PWC367/).
 
 ***
 
