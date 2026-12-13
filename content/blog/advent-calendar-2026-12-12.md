@@ -9,7 +9,7 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 11**](/blog/advent-calendar-2026-12-11) &nbsp; | &nbsp; **Day 12** &nbsp; |
+### | &nbsp; [**Day 11**](/blog/advent-calendar-2026-12-11) &nbsp; | &nbsp; **Day 12** &nbsp; | &nbsp; [**Day 13**](/blog/advent-calendar-2026-12-13) &nbsp; |
 ***
 
 The gift is presented by `Abigail`. Today he is talking about his solution to [**The Weekly Challenge - 368**](/blog/perl-weekly-challenge-368). This is re-produced for `Advent Calendar 2026` from the original [**post 1**](https://abigail.github.io/HTML/Perl-Weekly-Challenge/week-368-1.html) and [**post 2**](https://abigail.github.io/HTML/Perl-Weekly-Challenge/week-368-2.html).
