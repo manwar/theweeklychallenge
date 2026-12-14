@@ -41,15 +41,15 @@ sub proc($paragraph, @banned) {
     if ($paragraph =~ /\s/) {
         @words = split ' ', lc $paragraph;
     } else {
-    my $word;
-    for my $letter (split '', lc $paragraph) {
-        if ($letter =~ /[a-zA-Z]/) {
-            $word .= $letter;
-        } else {
-            push @words, $word;
-            $word = "";
+        my $word;
+        for my $letter (split '', lc $paragraph) {
+            if ($letter =~ /[a-zA-Z]/) {
+                $word .= $letter;
+            } else {
+                push @words, $word;
+                $word = "";
+            }
         }
-    }
     }
     my %h;
     foreach my $word (@words) {
