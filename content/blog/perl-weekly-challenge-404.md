@@ -27,7 +27,7 @@ Welcome to the `Week #404` of `The Weekly Challenge`.
 
 Welcome aboard, [**Ronald Schmidt**](https://github.com/ronaldws345) and thanks for your first contributions in [**Perl**](https://github.com/manwar/perlweeklychallenge-club/tree/master/challenge-402/ronaldws345/perl) and [**JavaScript**](https://github.com/manwar/perlweeklychallenge-club/tree/master/challenge-402/ronaldws345/javascript).
 
-For second week in a row, guest contributions is higher than regular contribions. Two members, **Abigail** and **Roger Bell_West**, are the top contributions. Well done and keep it up.
+For second week in a row, guest contributions is higher than regular contributions. Two members, **Abigail** and **Roger Bell_West**, are the top contributors. Well done and keep it up.
 
 For **Advent Calendar 2026**, I am going through past blog post in the year so far, the collection is priceless. So far, I got **20** blog posts for the calendar and still need **4** more, ideally from someone who never blogged before. I want to keep `one-member one-post` policy ideally. If I don't find any then I might relax this rule.
 
