@@ -287,7 +287,7 @@ Write a script to filter out every vowel `(a, e, i, o, u)` while preserving the 
 #### Example 3
 
     Input: $str = "rhythms"
-    Output: "rythms"
+    Output: "rhythms"
 
 #### Example 4
 
