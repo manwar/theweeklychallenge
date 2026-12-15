@@ -154,7 +154,7 @@ if (localStorage.getItem('twc-theme') === 'light') {
             <a href="https://theweeklychallenge.org/blog">Blog</a><span class="bc-sep">›</span>
             <span>Advent Calendar - December 14, 2026</span>
         </nav>
-        <span class="reading-time" title="566 words">
+        <span class="reading-time" title="569 words">
   <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
        aria-hidden="true">
@@ -181,7 +181,7 @@ if (localStorage.getItem('twc-theme') === 'light') {
     <article class="prose">
 
         <h2 id="advent-calendar-2026"><a href="/blog/advent-calendar-2026"><strong>Advent Calendar 2026</strong></a></h2>
-<h3 id="--day-13----day-14--">|   <a href="/blog/advent-calendar-2026-12-13"><strong>Day 13</strong></a>   |   <strong>Day 14</strong>   |</h3>
+<h3 id="--day-13----day-14----day-15--">|   <a href="/blog/advent-calendar-2026-12-13"><strong>Day 13</strong></a>   |   <strong>Day 14</strong>   |   <a href="/blog/advent-calendar-2026-12-15"><strong>Day 15</strong></a>   |</h3>
 <hr>
 <p>The gift is presented by <code>David Ferrone</code>. Today he is talking about his solution to <a href="/blog/perl-weekly-challenge-370"><strong>The Weekly Challenge - 370</strong></a>. This is re-produced for <code>Advent Calendar 2026</code> from the original <a href="https://dev.to/zapwai/random-scrambles-2703"><strong>post</strong></a>.</p>
 <hr>
@@ -191,7 +191,7 @@ if (localStorage.getItem('twc-theme') === 'light') {
 <blockquote>
 <p>You are given a string paragraph and an array of the banned words. Write a script to return the most popular word that is not banned. It is guaranteed there is at least one word that is not banned and the answer is unique. The words in paragraph are case-insensitive and the answer should be in lowercase. The words can not contain punctuation symbols.</p>
 </blockquote>
-<p>For frequency of words I immediately plan to use a hash. My only hangup on this one was when the input paragraph was not space separated but used punctuation marks instead. This could be more robust, but that&rsquo;s an abnormal input. I turn everything lowercase, check for spaces, strip out the punctuation marks, and put the word count in the hash <code>%h</code>. Then we ignore banned words.</p>
+<p>For frequency of words I immediately plan to use a hash. My only hangup on this one was when the input paragraph was not space separated but used punctuation marks instead. This could be more robust, but that&rsquo;s an abnormal input. I turn everything lowercase, check for spaces, strip out the punctuation marks, and put the word count in the hash %h. Then we ignore banned words.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">strip</span>($w) {
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $out;
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> <span style="color:#66d9ef">my</span> $letter (split <span style="color:#e6db74">&#39;&#39;</span>, $w) {
@@ -206,15 +206,15 @@ if (localStorage.getItem('twc-theme') === 'light') {
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> ($paragraph <span style="color:#f92672">=~</span><span style="color:#e6db74"> /\s/</span>) {
 </span></span><span style="display:flex;"><span>        @words <span style="color:#f92672">=</span> split <span style="color:#e6db74">&#39; &#39;</span>, lc $paragraph;
 </span></span><span style="display:flex;"><span>    } <span style="color:#66d9ef">else</span> {
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $word;
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">for</span> <span style="color:#66d9ef">my</span> $letter (split <span style="color:#e6db74">&#39;&#39;</span>, lc $paragraph) {
-</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">if</span> ($letter <span style="color:#f92672">=~</span><span style="color:#e6db74"> /[a-zA-Z]/</span>) {
-</span></span><span style="display:flex;"><span>                $word <span style="color:#f92672">.=</span> $letter;
-</span></span><span style="display:flex;"><span>            } <span style="color:#66d9ef">else</span> {
-</span></span><span style="display:flex;"><span>                push @words, $word;
-</span></span><span style="display:flex;"><span>                $word <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;&#34;</span>;
-</span></span><span style="display:flex;"><span>            }
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $word;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> <span style="color:#66d9ef">my</span> $letter (split <span style="color:#e6db74">&#39;&#39;</span>, lc $paragraph) {
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">if</span> ($letter <span style="color:#f92672">=~</span><span style="color:#e6db74"> /[a-zA-Z]/</span>) {
+</span></span><span style="display:flex;"><span>            $word <span style="color:#f92672">.=</span> $letter;
+</span></span><span style="display:flex;"><span>        } <span style="color:#66d9ef">else</span> {
+</span></span><span style="display:flex;"><span>            push @words, $word;
+</span></span><span style="display:flex;"><span>            $word <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;&#34;</span>;
 </span></span><span style="display:flex;"><span>        }
+</span></span><span style="display:flex;"><span>    }
 </span></span><span style="display:flex;"><span>    }
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> %h;
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">foreach</span> <span style="color:#66d9ef">my</span> $word (@words) {
@@ -256,14 +256,14 @@ if (localStorage.getItem('twc-theme') === 'light') {
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">scramble</span>($s) {
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $len <span style="color:#f92672">=</span> length($s);
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> ($len <span style="color:#f92672">==</span> <span style="color:#ae81ff">1</span>) {
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> $s;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> $s;
 </span></span><span style="display:flex;"><span>    } <span style="color:#66d9ef">else</span> {
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $pt <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span> <span style="color:#f92672">+</span> ($len <span style="color:#f92672">-</span> <span style="color:#ae81ff">1</span>) <span style="color:#f92672">*</span> rand();
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $a <span style="color:#f92672">=</span> substr $s, <span style="color:#ae81ff">0</span>, $pt;
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $b <span style="color:#f92672">=</span> substr $s, $pt;
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $a_new <span style="color:#f92672">=</span> (int <span style="color:#ae81ff">2</span><span style="color:#f92672">*</span>rand() <span style="color:#f92672">==</span> <span style="color:#ae81ff">0</span>) ? $a : scramble($a);
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $b_new <span style="color:#f92672">=</span> (int <span style="color:#ae81ff">2</span><span style="color:#f92672">*</span>rand() <span style="color:#f92672">==</span> <span style="color:#ae81ff">0</span>) ? $b : scramble($b);
-</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $out <span style="color:#f92672">=</span> (int <span style="color:#ae81ff">2</span><span style="color:#f92672">*</span>rand() <span style="color:#f92672">==</span> <span style="color:#ae81ff">0</span>) ? $a_new<span style="color:#f92672">.</span>$b_new : $b_new<span style="color:#f92672">.</span>$a_new;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $pt <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span> <span style="color:#f92672">+</span> ($len <span style="color:#f92672">-</span> <span style="color:#ae81ff">1</span>) <span style="color:#f92672">*</span> rand();
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $a <span style="color:#f92672">=</span> substr $s, <span style="color:#ae81ff">0</span>, $pt;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $b <span style="color:#f92672">=</span> substr $s, $pt;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $a_new <span style="color:#f92672">=</span> (int <span style="color:#ae81ff">2</span><span style="color:#f92672">*</span>rand() <span style="color:#f92672">==</span> <span style="color:#ae81ff">0</span>) ? $a : scramble($a);
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $b_new <span style="color:#f92672">=</span> (int <span style="color:#ae81ff">2</span><span style="color:#f92672">*</span>rand() <span style="color:#f92672">==</span> <span style="color:#ae81ff">0</span>) ? $b : scramble($b);
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> $out <span style="color:#f92672">=</span> (int <span style="color:#ae81ff">2</span><span style="color:#f92672">*</span>rand() <span style="color:#f92672">==</span> <span style="color:#ae81ff">0</span>) ? $a_new<span style="color:#f92672">.</span>$b_new : $b_new<span style="color:#f92672">.</span>$a_new;
 </span></span><span style="display:flex;"><span>    }
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><hr>
@@ -290,6 +290,15 @@ if (localStorage.getItem('twc-theme') === 'light') {
         Related Posts
     </h3>
     <div class="related-posts-grid">
+        <a class="related-post-card" href="/blog/advent-calendar-2026-12-15/">
+            <span class="related-post-section">blog</span>
+            <span class="related-post-title">Advent Calendar - December 15, 2026</span>
+            <span class="related-post-tags">
+                <span class="related-post-tag">Perl</span>
+                <span class="related-post-tag">Python</span>
+            </span>
+            <span class="related-post-date">15 Dec 2026</span>
+        </a>
         <a class="related-post-card" href="/blog/advent-calendar-2026/">
             <span class="related-post-section">blog</span>
             <span class="related-post-title">Advent Calendar 2026</span>
@@ -297,7 +306,7 @@ if (localStorage.getItem('twc-theme') === 'light') {
                 <span class="related-post-tag">Perl</span>
                 <span class="related-post-tag">Raku</span>
             </span>
-            <span class="related-post-date">14 Dec 2026</span>
+            <span class="related-post-date">15 Dec 2026</span>
         </a>
         <a class="related-post-card" href="/blog/recap-challenge-403/">
             <span class="related-post-section">blog</span>
@@ -305,16 +314,6 @@ if (localStorage.getItem('twc-theme') === 'light') {
             <span class="related-post-tags">
                 <span class="related-post-tag">Perl</span>
                 <span class="related-post-tag">Raku</span>
-            </span>
-            <span class="related-post-date">14 Dec 2026</span>
-        </a>
-        <a class="related-post-card" href="/blog/perl-weekly-challenge-404/">
-            <span class="related-post-section">blog</span>
-            <span class="related-post-title">The Weekly Challenge - 404</span>
-            <span class="related-post-tags">
-                <span class="related-post-tag">Perl</span>
-                <span class="related-post-tag">Raku</span>
-                <span class="related-post-tag">Challenge</span>
             </span>
             <span class="related-post-date">14 Dec 2026</span>
         </a>
