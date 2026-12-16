@@ -9,7 +9,7 @@ tags: ["Perl", "Python"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 14**](/blog/advent-calendar-2026-12-14) &nbsp; | &nbsp; **Day 15** &nbsp; |
+### | &nbsp; [**Day 14**](/blog/advent-calendar-2026-12-14) &nbsp; | &nbsp; **Day 15** &nbsp; | &nbsp; [**Day 16**](/blog/advent-calendar-2026-12-16) &nbsp; |
 ***
 
 The gift is presented by `Simon Green`. Today he is talking about his solution to [**The Weekly Challenge - 371**](/blog/perl-weekly-challenge-371). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://dev.to/simongreennet/weekly-challenge-question-the-bits-4lnd).
