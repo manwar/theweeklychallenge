@@ -9,7 +9,7 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 15**](/blog/advent-calendar-2026-12-15) &nbsp; | &nbsp; **Day 16** &nbsp; |
+### | &nbsp; [**Day 15**](/blog/advent-calendar-2026-12-15) &nbsp; | &nbsp; **Day 16** &nbsp; | &nbsp; [**Day 17**](/blog/advent-calendar-2026-12-17) &nbsp; |
 ***
 
 The gift is presented by `Ali Moradi`. Today he is talking about his solution to [**The Weekly Challenge - 372**](/blog/perl-weekly-challenge-372). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://deadmarshal.blogspot.com/2026/07/twc372.html).
