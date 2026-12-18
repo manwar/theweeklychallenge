@@ -9,7 +9,7 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 16**](/blog/advent-calendar-2026-12-16) &nbsp; | &nbsp; **Day 17** &nbsp; |
+### | &nbsp; [**Day 16**](/blog/advent-calendar-2026-12-16) &nbsp; | &nbsp; **Day 17** &nbsp; | &nbsp; [**Day 18**](/blog/advent-calendar-2026-12-18) &nbsp; |
 ***
 
 The gift is presented by `Thomas Kohler`. Today he is talking about his solution to [**The Weekly Challenge - 373**](/blog/perl-weekly-challenge-373). This is re-produced for `Advent Calendar 2026` from the original [**post 1**](http://gott-gehabt.de/800_wer_wir_sind/thomas/Homepage/Computer/perl/theweeklychallenge-373-1.html) and [**post 2**](http://gott-gehabt.de/800_wer_wir_sind/thomas/Homepage/Computer/perl/theweeklychallenge-373-2.html).
