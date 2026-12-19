@@ -9,12 +9,15 @@ tags: ["Perl", "Raku", "Java", "Python", "PostgreSQL"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 17**](/blog/advent-calendar-2026-12-17) &nbsp; | &nbsp; **Day 18** &nbsp; |
+### | &nbsp; [**Day 17**](/blog/advent-calendar-2026-12-17) &nbsp; | &nbsp; **Day 18** &nbsp; | &nbsp; [**Day 19**](/blog/advent-calendar-2026-12-19) &nbsp; |
 ***
 
 The gift is presented by `Luca Ferrari`. Today he is talking about his solution to [**The Weekly Challenge - 369**](/blog/perl-weekly-challenge-369). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://fluca1978.github.io/2026/04/13/PerlWeeklyChallenge369.html).
 
 ***
+
+This post presents my solutions to the [**Perl Weekly Challenge 369**](https://perlweeklychallenge.org/blog/perl-weekly-challenge-369).
+
 I keep doing the Perl Weekly Challenge in order to mantain my coding skills in good shape, as well as in order to learn new things, with particular regard to Raku, a language that I love.
 This week, I solved the following tasks:
 
