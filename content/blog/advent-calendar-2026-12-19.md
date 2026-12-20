@@ -9,7 +9,7 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 18**](/blog/advent-calendar-2026-12-18) &nbsp; | &nbsp; **Day 19** &nbsp; |
+### | &nbsp; [**Day 18**](/blog/advent-calendar-2026-12-18) &nbsp; | &nbsp; **Day 19** &nbsp; | &nbsp; [**Day 20**](/blog/advent-calendar-2026-12-20) &nbsp; |
 ***
 
 The gift is presented by `Adam Russell`. Today he is talking about his solution to [**The Weekly Challenge - 383**](/blog/perl-weekly-challenge-383). This is re-produced for `Advent Calendar 2026` from the original [**post**](http://rabbitfarm.com/cgi-bin/blosxom/perl/2026/07/25).
@@ -122,7 +122,6 @@ Just to make sure things work as expected we’ll define a few short tests.
   }
 
   Fragment referenced in 1.
-```
 
 ## Sample Run
 
@@ -147,7 +146,7 @@ Just to make sure things work as expected we’ll define a few short tests.
     ⟨main 10 ⟩
 ```
 
-To be clear, in order to convert any hex color to its nearest web-safe equivalent, you need to convert the `hex` string to `RGB` decimal values, round each channel to the nearest multiple of 51 (since `0x33` is `51`), and convert it back to `hex`.
+To be clear, in order to convert any hex color to its nearest web-safe equivalent, you need to convert the hex string to RGB decimal values, round each channel to the nearest multiple of 51 (since 0x33 is 51), and convert it back to hex.
 
 Let’s first consider the removal of any leading octothorpe and make sure the input is of the right length.
 
