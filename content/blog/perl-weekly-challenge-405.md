@@ -274,7 +274,7 @@ Write a script if you can transform `$source` into `$target` using exactly one o
 #### Example 4
 
     Input: $source = "cab"
-           $target = "ad
+           $target = "ad"
     Output: false
 
     Requires more than one edit.
