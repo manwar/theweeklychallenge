@@ -154,7 +154,7 @@ if (localStorage.getItem('twc-theme') === 'light') {
             <a href="https://theweeklychallenge.org/blog">Blog</a><span class="bc-sep">›</span>
             <span>Advent Calendar - December 20, 2026</span>
         </nav>
-        <span class="reading-time" title="1125 words">
+        <span class="reading-time" title="1128 words">
   <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
        aria-hidden="true">
@@ -181,7 +181,7 @@ if (localStorage.getItem('twc-theme') === 'light') {
     <article class="prose">
 
         <h2 id="advent-calendar-2026"><a href="/blog/advent-calendar-2026"><strong>Advent Calendar 2026</strong></a></h2>
-<h3 id="--day-19----day-20--">|   <a href="/blog/advent-calendar-2026-12-19"><strong>Day 19</strong></a>   |   <strong>Day 20</strong>   |</h3>
+<h3 id="--day-19----day-20----day-21--">|   <a href="/blog/advent-calendar-2026-12-19"><strong>Day 19</strong></a>   |   <strong>Day 20</strong>   |   <a href="/blog/advent-calendar-2026-12-21"><strong>Day 21</strong></a>   |</h3>
 <hr>
 <p>The gift is presented by <code>E. Choroba</code>. Today he is talking about his solution to <a href="/blog/perl-weekly-challenge-391"><strong>The Weekly Challenge - 391</strong></a>. This is re-produced for <code>Advent Calendar 2026</code> from the original <a href="https://blogs.perl.org/users/e_choroba/2026/09/two-optimisation-tasks-in-the-weekly-challenge-391.html"><strong>post</strong></a>.</p>
 <hr>
@@ -202,7 +202,7 @@ if (localStorage.getItem('twc-theme') === 'light') {
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> @m % 2 ? $m[ $#m <span style="color:#f92672">/</span> <span style="color:#ae81ff">2</span> ]
 </span></span><span style="display:flex;"><span>                  : ($m[ $#m <span style="color:#e6db74">/ 2 ] + $m[ @m /</span> <span style="color:#ae81ff">2</span> ]) <span style="color:#f92672">/</span> <span style="color:#ae81ff">2</span>
 </span></span><span style="display:flex;"><span>}
-</span></span></code></pre></div><p>My initial idea was to create a sliding window of <code>size 2</code>. Let the window slide over the merging arrays, stop at the middle and report the median. Unfortunately, the code doesn’t stay elegant. We only populate the @m array when at the right position, before reaching the middle we just adjust the indices into the two merging arrays.</p>
+</span></span></code></pre></div><p>My initial idea was to create a sliding window of size 2. Let the window slide over the merging arrays, stop at the middle and report the median. Unfortunately, the code doesn’t stay elegant. We only populate the @m array when at the right position, before reaching the middle we just adjust the indices into the two merging arrays.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#66d9ef">use</span> POSIX <span style="color:#e6db74">qw{ ceil }</span>;
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">array_median_sliding</span>($arr1, $arr2) {
@@ -262,7 +262,7 @@ Extract depths: (20, 18, 10, 25, 30)
 <p>Let’s modify the input slightly:</p>
 <pre><code>[10, 20], [15, 10], [16, 18], [17, 25], [20, 30]
 </code></pre>
-<p>We can’t use the first box, because it rules out boxes number two and three, leading to only 3 boxes stacked in each other. Starting from the second box, though, allows us to stack <code>4 boxes</code>. And you can imagine this can happen many times in the sequence. In fact, this seems almost like a longest common subsequence problem, which is <strong>NP-hard</strong>.</p>
+<p>We can’t use the first box, because it rules out boxes number two and three, leading to only 3 boxes stacked in each other. Starting from the second box, though, allows us to stack 4 boxes. And you can imagine this can happen many times in the sequence. In fact, this seems almost like a longest common subsequence problem, which is <strong>NP-hard</strong>.</p>
 <p>Fortunately, it’s not that bad. I proceeded in steps: in each step, I took all the possible sequences of a given length, and tried to extend them by one box.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">arrange_box</span>(@boxes) {
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> @s <span style="color:#f92672">=</span> map $_<span style="color:#f92672">-&gt;</span>[<span style="color:#ae81ff">1</span>],
@@ -292,7 +292,7 @@ Extract depths: (20, 18, 10, 25, 30)
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> $max_length
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><p>Note that we only work with the depths (see the map at the beginning of the subroutine). We know that widths are already sorted, and if there are several boxes of the same width, they are sorted by their depth in descending order, so we’ll never try two boxes of the same width in the same sequence: <code>$s[$following]</code> is never greater than <code>$s[$box]</code> for the boxes of the same <code>$width</code>.</p>
-<p>For a randomly generated list of <code>100 boxes</code>, the number of possible sequences of length <code>8</code> can easily reach <code>2.5×106</code> (try adding <code>warn scalar keys %path;</code> at the beginning of the <code>while</code> loop). It’s slow and consumes a lot of memory.</p>
+<p>For a randomly generated list of 100 boxes, the number of possible sequences of length <code>8</code> can easily reach <code>2.5×106</code> (try adding <code>warn scalar keys %path;</code> at the beginning of the <code>while</code> loop). It’s slow and consumes a lot of memory.</p>
 <p>Fortunately, we don’t really need to remember the whole sequences. We are interested in their lengths—and in each step, we build all the sequences of the same length. The only information we actually need is the last element of each sequence. This leads to the following code:</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">arrange_box</span>(@boxes) {
 </span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> @s <span style="color:#f92672">=</span> map $_<span style="color:#f92672">-&gt;</span>[<span style="color:#ae81ff">1</span>],
@@ -338,6 +338,14 @@ Extract depths: (20, 18, 10, 25, 30)
         Related Posts
     </h3>
     <div class="related-posts-grid">
+        <a class="related-post-card" href="/blog/advent-calendar-2026-12-21/">
+            <span class="related-post-section">blog</span>
+            <span class="related-post-title">Advent Calendar - December 21, 2026</span>
+            <span class="related-post-tags">
+                <span class="related-post-tag">Perl</span>
+            </span>
+            <span class="related-post-date">21 Dec 2026</span>
+        </a>
         <a class="related-post-card" href="/blog/advent-calendar-2026/">
             <span class="related-post-section">blog</span>
             <span class="related-post-title">Advent Calendar 2026</span>
@@ -345,7 +353,7 @@ Extract depths: (20, 18, 10, 25, 30)
                 <span class="related-post-tag">Perl</span>
                 <span class="related-post-tag">Raku</span>
             </span>
-            <span class="related-post-date">20 Dec 2026</span>
+            <span class="related-post-date">21 Dec 2026</span>
         </a>
         <a class="related-post-card" href="/blog/advent-calendar-2026-12-19/">
             <span class="related-post-section">blog</span>
@@ -354,16 +362,6 @@ Extract depths: (20, 18, 10, 25, 30)
                 <span class="related-post-tag">Perl</span>
             </span>
             <span class="related-post-date">19 Dec 2026</span>
-        </a>
-        <a class="related-post-card" href="/blog/advent-calendar-2026-12-18/">
-            <span class="related-post-section">blog</span>
-            <span class="related-post-title">Advent Calendar - December 18, 2026</span>
-            <span class="related-post-tags">
-                <span class="related-post-tag">Perl</span>
-                <span class="related-post-tag">Raku</span>
-                <span class="related-post-tag">Java</span>
-            </span>
-            <span class="related-post-date">18 Dec 2026</span>
         </a>
     </div>
 </div>

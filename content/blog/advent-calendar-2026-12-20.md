@@ -9,7 +9,7 @@ tags: ["Perl"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 19**](/blog/advent-calendar-2026-12-19) &nbsp; | &nbsp; **Day 20** &nbsp; |
+### | &nbsp; [**Day 19**](/blog/advent-calendar-2026-12-19) &nbsp; | &nbsp; **Day 20** &nbsp; | &nbsp; [**Day 21**](/blog/advent-calendar-2026-12-21) &nbsp; |
 ***
 
 The gift is presented by `E. Choroba`. Today he is talking about his solution to [**The Weekly Challenge - 391**](/blog/perl-weekly-challenge-391). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://blogs.perl.org/users/e_choroba/2026/09/two-optimisation-tasks-in-the-weekly-challenge-391.html).
@@ -37,7 +37,7 @@ sub array_median_naive($arr1, $arr2) {
 }
 ```
 
-My initial idea was to create a sliding window of `size 2`. Let the window slide over the merging arrays, stop at the middle and report the median. Unfortunately, the code doesn’t stay elegant. We only populate the @m array when at the right position, before reaching the middle we just adjust the indices into the two merging arrays.
+My initial idea was to create a sliding window of size 2. Let the window slide over the merging arrays, stop at the middle and report the median. Unfortunately, the code doesn’t stay elegant. We only populate the @m array when at the right position, before reaching the middle we just adjust the indices into the two merging arrays.
 
 ```perl
 use POSIX qw{ ceil };
@@ -110,7 +110,7 @@ Let’s modify the input slightly:
 
     [10, 20], [15, 10], [16, 18], [17, 25], [20, 30]
 
-We can’t use the first box, because it rules out boxes number two and three, leading to only 3 boxes stacked in each other. Starting from the second box, though, allows us to stack `4 boxes`. And you can imagine this can happen many times in the sequence. In fact, this seems almost like a longest common subsequence problem, which is **NP-hard**.
+We can’t use the first box, because it rules out boxes number two and three, leading to only 3 boxes stacked in each other. Starting from the second box, though, allows us to stack 4 boxes. And you can imagine this can happen many times in the sequence. In fact, this seems almost like a longest common subsequence problem, which is **NP-hard**.
 
 Fortunately, it’s not that bad. I proceeded in steps: in each step, I took all the possible sequences of a given length, and tried to extend them by one box.
 
@@ -146,7 +146,7 @@ sub arrange_box(@boxes) {
 
 Note that we only work with the depths (see the map at the beginning of the subroutine). We know that widths are already sorted, and if there are several boxes of the same width, they are sorted by their depth in descending order, so we’ll never try two boxes of the same width in the same sequence: `$s[$following]` is never greater than `$s[$box]` for the boxes of the same `$width`.
 
-For a randomly generated list of `100 boxes`, the number of possible sequences of length `8` can easily reach `2.5×106` (try adding `warn scalar keys %path;` at the beginning of the `while` loop). It’s slow and consumes a lot of memory.
+For a randomly generated list of 100 boxes, the number of possible sequences of length `8` can easily reach `2.5×106` (try adding `warn scalar keys %path;` at the beginning of the `while` loop). It’s slow and consumes a lot of memory.
 
 Fortunately, we don’t really need to remember the whole sequences. We are interested in their lengths—and in each step, we build all the sequences of the same length. The only information we actually need is the last element of each sequence. This leads to the following code:
 
