@@ -48,20 +48,20 @@ Following members shared solutions to both tasks in `Perl` and `Raku` as well as
 
 <br>
 
-#### 1. Perl: 20915 (65%)
+#### 1. Perl: 20917 (65%)
 #### 2. Raku: 11156 (35%)
-#### 3. Blog: 7647
+#### 3. Blog: 7649
 
 <br>
 
 ## CONTRIBUTION STATS {#CONTRIBUTIONSTATS}
 ***
 
-The total contributions in the week is `67`. Well done **Team PWC**. I would also like to thank `Raku` contributors for catching up.
+The total contributions in the week is `71`. Well done **Team PWC**. I would also like to thank `Raku` contributors for catching up.
 
-#### 1. Perl: 34
+#### 1. Perl: 36
 #### 2. Raku: 24
-#### 3. Blog: 9
+#### 3. Blog: 11
 
 <br>
 
@@ -385,7 +385,7 @@ The total contributions in the week is `67`. Well done **Team PWC**. I would als
 ## CENTURION CLUB {#CENTURIONCLUB}
 ***
 
-    Jaldhar H. Vyas (3980), Luca Ferrari (3710), Roger Bell_West (3690), Laurent Rosenfeld (2906), Arne Sommer (2722), Athanasius (2700), Ulrich Rieke (2554), Lubos Kolouch (2218), Jorg Sommrey (1966), W. Luis Mochan (1834), Flavio Poletti (1716), E. Choroba (1708), Simon Green (1644), Packy Anderson (1582), Thomas Kohler (1578), Peter Campbell Smith (1564), Dave Jacoby (1500), Paulo Custodio (1476), Adam Russell (1458), Mark Anderson (1384), Colin Crain (1336), Ali Moradi (1240), Bob Lied (1216), Feng Chang (1202), Robbie Hatley (1184), Matthias Muth (1044), David Ferrone (1044), Mohammad Sajid Anwar (1014), Jan Krnavek (972), Niels van Dijke (948), Wanderdoc (938), Robert Ransbottom (912), Cheok-Yin Fung (892), James Smith (882), Peter Meszaros (876), Duncan C. White (794), Matthew Neleigh (780), Abigail (690), Bruce Gray (674), Stuart Little (644), Simon Proctor (632), Reinier Maliepaard (620), Robert DiCicco (574), Kjetil Skotheim (508), BarrOff (492), Stephen G. Lynn (478), Javier Luque (460), Ryan Thompson (460), Ruben Westerberg (452), Andrew Shitov (372), Pete Houston (360), Joelle Maslak (318), Steven Wilson (286), Andrezgz (264), Andreas Mahnke (252), Yet Ebreo (222), Alexander Pankoff (220), Walt Mankowski (210), Markus Holzer (198), Solathian (198), Myoungjin Jeon (192), Noud Aldenhoven (188), Marton Polgar (182), Avery Adams (176), David Smith (176), Kevin Colyer (176), Nelo Tovar (176), Aaron Smith (174), Duane Powell (164), Kian-Meng Ang (162), Mark Senn (156), Mariano Spadaccini (156), Yitzchak Scott-Thoennes (156), Humberto Massa (148), Dave Cross (140), Shahed Nooshmand (140), Andinus (132), Pip Stuart (132), Cristina Heredia (126), Joan Mimosinnet (120), Kang-min Liu (118), Santiago Leyva (118), Julio de Castro (116), Matt Martini (116), Saif Ahmed (114), Gustavo Chaves (112), Vinod Kumar K (108), Alicia Bielsa (106), Burkhard Nickels (106), Nuno Vieira (104).
+    Jaldhar H. Vyas (3980), Luca Ferrari (3710), Roger Bell_West (3690), Laurent Rosenfeld (2906), Arne Sommer (2722), Athanasius (2700), Ulrich Rieke (2554), Lubos Kolouch (2218), Jorg Sommrey (1966), W. Luis Mochan (1834), Flavio Poletti (1716), E. Choroba (1708), Simon Green (1644), Packy Anderson (1582), Thomas Kohler (1578), Peter Campbell Smith (1564), Dave Jacoby (1500), Paulo Custodio (1476), Adam Russell (1458), Mark Anderson (1384), Colin Crain (1336), Ali Moradi (1240), Bob Lied (1216), Feng Chang (1202), Robbie Hatley (1184), Matthias Muth (1044), David Ferrone (1044), Mohammad Sajid Anwar (1014), Jan Krnavek (972), Niels van Dijke (948), Wanderdoc (938), Robert Ransbottom (912), Cheok-Yin Fung (892), James Smith (882), Peter Meszaros (876), Duncan C. White (794), Matthew Neleigh (780), Abigail (690), Bruce Gray (674), Stuart Little (644), Simon Proctor (632), Reinier Maliepaard (628), Robert DiCicco (574), Kjetil Skotheim (508), BarrOff (492), Stephen G. Lynn (478), Javier Luque (460), Ryan Thompson (460), Ruben Westerberg (452), Andrew Shitov (372), Pete Houston (360), Joelle Maslak (318), Steven Wilson (286), Andrezgz (264), Andreas Mahnke (252), Yet Ebreo (222), Alexander Pankoff (220), Walt Mankowski (210), Markus Holzer (198), Solathian (198), Myoungjin Jeon (192), Noud Aldenhoven (188), Marton Polgar (182), Avery Adams (176), David Smith (176), Kevin Colyer (176), Nelo Tovar (176), Aaron Smith (174), Duane Powell (164), Kian-Meng Ang (162), Mark Senn (156), Mariano Spadaccini (156), Yitzchak Scott-Thoennes (156), Humberto Massa (148), Dave Cross (140), Shahed Nooshmand (140), Andinus (132), Pip Stuart (132), Cristina Heredia (126), Joan Mimosinnet (120), Kang-min Liu (118), Santiago Leyva (118), Julio de Castro (116), Matt Martini (116), Saif Ahmed (114), Gustavo Chaves (112), Vinod Kumar K (108), Alicia Bielsa (106), Burkhard Nickels (106), Nuno Vieira (104).
 
 <br>
 
@@ -463,6 +463,16 @@ Please checkout the technical class of **Andrew**'s **Raku** Knowledge. You can 
 
 [[**PERL #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/peter-meszaros/perl/ch-1.pl)]
 [[**PERL #2**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/peter-meszaros/perl/ch-2.pl)]
+
+***
+
+### Reinier Maliepaard
+![Reinier Maliepaard](/images/team/reinier-maliepaard.jpg)
+
+[[**PERL #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/reinier-maliepaard/perl/ch-1.pl)]
+[[**PERL #2**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/reinier-maliepaard/perl/ch-2.pl)]
+[[**BLOG #1**](https://reiniermaliepaard.nl/pwc/index.php?id=pwc404-1)]
+[[**BLOG #2**](https://reiniermaliepaard.nl/pwc/index.php?id=pwc404-2)]
 
 ***
 
