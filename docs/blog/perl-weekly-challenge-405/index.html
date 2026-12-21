@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link rel="canonical" href="https://theweeklychallenge.org/blog/perl-weekly-challenge-405/">
+    <title>The Weekly Challenge - 405 | Dec 2026 | The Weekly Challenge</title>
+
+    
+    <meta name="description" content="The Weekly Challenge - 405">
+    <meta name="author" content="Mohammad Sajid Anwar">
+    
+
+    
+    <meta property="og:site_name"   content="The Weekly Challenge">
+    <meta property="og:type"        content="article">
+    <meta property="og:url"         content="https://theweeklychallenge.org/blog/perl-weekly-challenge-405/">
+    <meta property="og:title"       content="The Weekly Challenge - 405">
+    <meta property="og:description" content="The Weekly Challenge - 405">
+    <meta property="og:image" content="https://theweeklychallenge.org/images/og-image.jpg">
+    
+    <meta property="article:published_time" content="2026-12-21T00:00:00Z">
+    <meta property="article:modified_time"  content="2026-12-21T00:00:00Z">
+    <meta property="article:author" content="Mohammad Sajid Anwar">
+    
+
+    
+    <meta name="twitter:card"        content="summary_large_image">
+    <meta name="twitter:title"       content="The Weekly Challenge - 405">
+    <meta name="twitter:description" content="The Weekly Challenge - 405">
+    <meta name="twitter:image" content="https://theweeklychallenge.org/images/og-image.jpg">
+    <meta name="twitter:site" content="@PerlWChallenge">
+
+    
+    <link rel="icon" type="image/x-icon" href="https://theweeklychallenge.org/images/favicon.ico">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    
+    <link rel="stylesheet" href="https://theweeklychallenge.org/css/twc.css">
+
+    
+
+    
+
+    
+    
+
+    /* Google Search Console */
+    <meta name="google-site-verification" content="zVrrQhRg4ReGc9zXOtGdtVyhqeN9uaCdsashWPRY-5I" />
+</head>
+<script>
+ 
+if (localStorage.getItem('twc-theme') === 'light') {
+    document.documentElement.classList.add('light-mode-pre');
+}
+</script>
+<body data-url="https://theweeklychallenge.org/blog/perl-weekly-challenge-405/">
+    <nav class="twc-nav" id="twc-nav">
+    <div class="nav-inner">
+        <a href="https://theweeklychallenge.org/" class="nav-logo">
+            
+            <img src="https://theweeklychallenge.org/images/logo.svg" alt="The Weekly Challenge" height="36">
+            
+        </a>
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle light/dark mode">
+            <span id="theme-icon">☀️</span>
+        </button>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="https://theweeklychallenge.org/" class="nav-link">Home</a></li>
+            <li><a href="https://theweeklychallenge.org/about" class="nav-link">About</a></li>
+
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link nav-drop-toggle">Community <span class="drop-arrow">&#9660;</span></a>
+                <ul class="nav-dropdown-menu">
+                    <li><a href="https://theweeklychallenge.org/champions">Champions</a></li>
+                    <li><a href="https://theweeklychallenge.org/guests">Guests</a></li>
+                    <li><a href="https://theweeklychallenge.org/regulars">Regulars</a></li>
+                </ul>
+            </li>
+
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link nav-drop-toggle">This Week <span class="drop-arrow">&#9660;</span></a>
+                <ul class="nav-dropdown-menu">
+                    <li><a href="https://theweeklychallenge.org/challenges">Challenges</a></li>
+                    <li><a href="https://theweeklychallenge.org/chart">Chart</a></li>
+                    <li><a href="https://theweeklychallenge.org/guest-contributions">Guest Contributions</a></li>
+                </ul>
+            </li>
+
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link nav-drop-toggle">Reviews <span class="drop-arrow">&#9660;</span></a>
+                <ul class="nav-dropdown-menu">
+                    <li><a href="https://theweeklychallenge.org/p5-reviews">Perl</a></li>
+                    <li><a href="https://theweeklychallenge.org/p6-reviews">Raku</a></li>
+                    <li><a href="https://theweeklychallenge.org/recaps">Recaps</a></li>
+                </ul>
+            </li>
+
+            <li><a href="https://theweeklychallenge.org/blogs" class="nav-link">Blogs</a></li>
+
+            <li>
+                <a href="https://theweeklychallenge.org/search" class="nav-link nav-search-link" title="Search (press /)">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="2.5"
+                         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                         style="vertical-align:-2px;margin-right:4px;">
+                        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>Search <kbd class="nav-kbd">/</kbd>
+                </a>
+            </li>
+
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link nav-drop-toggle">Info <span class="drop-arrow">&#9660;</span></a>
+                <ul class="nav-dropdown-menu">
+                    <li><a href="https://theweeklychallenge.org/tags">Tags</a></li>
+                    <li><a href="https://theweeklychallenge.org/sponsors">Sponsors</a></li>
+                    <li><a href="https://theweeklychallenge.org/faq">FAQ</a></li>
+                    <li><a href="https://theweeklychallenge.org/contact">Contact</a></li>
+                    <li><a href="https://theweeklychallenge.org/rss.xml">RSS Feed</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+    <div id="reading-progress-wrap"><div id="reading-progress"></div></div>
+
+    
+    <div id="perl-ad-target" data-no-styles></div>
+    <script src="https://perl-ads.perlhacks.com/perl-ads.js"></script>
+    <main class="main-content">
+        
+<div class="page-hero">
+    <div class="page-hero-inner">
+        <h1 class="page-title">The Weekly Challenge: 405</h1>
+        <nav class="breadcrumb">
+            <a href="https://theweeklychallenge.org/">Home</a>
+            <span class="bc-sep">›</span>
+            <a href="https://theweeklychallenge.org/blog">Blog</a><span class="bc-sep">›</span>
+            <span>The Weekly Challenge - 405</span>
+        </nav>
+        <span class="reading-time" title="1367 words">
+  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+       stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+       aria-hidden="true">
+    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+  </svg>
+  6 min read
+</span>
+
+        <div class="post-meta">
+            <span class="post-meta-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Published 21 Dec 2026
+            </span>
+            
+        </div>
+    </div>
+</div>
+
+<div class="content-wrap">
+    
+    <a href="https://theweeklychallenge.org/challenges" class="back-btn">&#8592; Back to Challenges</a>
+    
+    <article class="prose">
+
+        <h2 id="table-of-contents">TABLE OF CONTENTS</h2>
+<hr>
+<h3 id="1-headlines">  1. <a href="#HEADLINES">HEADLINES</a></h3>
+<h3 id="2-sponsor">  2. <a href="#SPONSOR">SPONSOR</a></h3>
+<h3 id="3-recap">  3. <a href="#RECAP">RECAP</a></h3>
+<h3 id="4-perl-review">  4. <a href="#PERLREVIEW">PERL REVIEW</a></h3>
+<h3 id="5-raku-review">  5. <a href="#RAKUREVIEW">RAKU REVIEW</a></h3>
+<h3 id="6-chart">  6. <a href="#CHART">CHART</a></h3>
+<h3 id="7-new-members">  7. <a href="#NEWMEMBERS">NEW MEMBERS</a></h3>
+<h3 id="8-guests">  8. <a href="#GUESTS">GUESTS</a></h3>
+<h3 id="9-task-1-single-character-delta">  9. <a href="#TASK1">TASK #1: Single Character Delta</a></h3>
+<h3 id="10-task-2-substring-counter">10. <a href="#TASK2">TASK #2: Substring Counter</a></h3>
+<h2 id="HEADLINES">HEADLINES</h2>
+<hr>
+<p>Welcome to the <code>Week #405</code> of <code>The Weekly Challenge</code>.</p>
+<p>For the first time, I see a new member joined the club, <strong>Star Contributors</strong>. For a long time, I have seen just three names i.e. <strong>Jaldhar H. Vyas</strong>, <strong>Packy Anderson</strong> and <strong>Roger Bell_West</strong>. After a long time, I see another name, <strong>Ali Moradi</strong>, in the list. To join the group, you would need to contribution solution to both tasks in <strong>Perl</strong> and <strong>Raku</strong> as well as one blog post.</p>
+<p>Once again, guest contributors continue to surprise everyone. They are still leading the contributions chart. Last week we had <strong>88</strong> guest contributions as compared to <strong>67</strong> regular contributions. I am planning to share detailed analysis of the year 2026 performance as the last post, <strong>Day 25</strong>, for <strong>Advent Calendar 2026</strong>.</p>
+<p>I would like to make this explicit, we only accept contributions by human. I am happy if that means fewer contributions. I have had few contributions in the past week that clearly mention <strong>AI assisted</strong>. I would like to keep the human touch otherwise there is no fun, if machine is doing all for you.</p>
+<p>Last but not least, I am looking for new sponsor for year <strong>2027</strong>. I am looking for monthly prize sponsor for the entire year <strong>2027</strong>. The total prize pot is <strong>$660</strong>. The breakdown <strong>$600=12*50</strong> plus transfer fee <strong>$60</strong>.</p>
+<p>Below is my contributions to the <code>Week #404</code>.</p>
+<h3 id="task-1-vowel-extractor">Task #1: Vowel Extractor</h3>
+<p><a href="https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/mohammad-anwar/perl/ch-1.pl"><strong>Source Code</strong></a></p>
+<hr>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">remove_vowels</span>($s) {
+</span></span><span style="display:flex;"><span>    $s <span style="color:#f92672">=~</span> tr<span style="color:#e6db74">/aeiou/</span><span style="color:#f92672">/</span>d;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> $s;
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p><a href="https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/mohammad-anwar/raku/ch-1.raku"><strong>Source Code</strong></a></p>
+<hr>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-raku" data-lang="raku"><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">remove-vowels</span>($s) {
+</span></span><span style="display:flex;"><span>    $s<span style="color:#f92672">.</span>trans<span style="color:#f92672">:</span> &lt;<span style="color:#e6db74">[aeiou]</span>&gt; <span style="color:#f92672">=&gt;</span> &#39;&#39;;
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p><a href="https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/mohammad-anwar/python/ch-1.py"><strong>Python</strong></a></p>
+<hr>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">remove_vowels</span>(s: str) <span style="color:#f92672">-&gt;</span> str:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> s<span style="color:#f92672">.</span>translate(str<span style="color:#f92672">.</span>maketrans(<span style="color:#e6db74">&#34;&#34;</span>, <span style="color:#e6db74">&#34;&#34;</span>, <span style="color:#e6db74">&#34;aeiou&#34;</span>))
+</span></span></code></pre></div><h3 id="task-2-total-distance">Task #2: Total Distance</h3>
+<p><a href="https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/mohammad-anwar/perl/ch-2.pl"><strong>Source Code</strong></a></p>
+<hr>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">typing_distance</span>($str) {
+</span></span><span style="display:flex;"><span>    state $pos <span style="color:#f92672">=</span> <span style="color:#66d9ef">do</span> {
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $layout <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;qwertyuiopasdfghjklzxcvbnm&#39;</span>;
+</span></span><span style="display:flex;"><span>        <span style="color:#f92672">+</span>{ map { substr($layout, $_, <span style="color:#ae81ff">1</span>) <span style="color:#f92672">=&gt;</span> $_ } <span style="color:#ae81ff">0</span> <span style="color:#f92672">..</span> length($layout) <span style="color:#f92672">-</span> <span style="color:#ae81ff">1</span> };
+</span></span><span style="display:flex;"><span>    };
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> ($curr, $dist) <span style="color:#f92672">=</span> (<span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">0</span>);
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> <span style="color:#66d9ef">my</span> $ch (split <span style="color:#e6db74">//</span>, $str) {
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $next <span style="color:#f92672">=</span> $pos<span style="color:#f92672">-&gt;</span>{$ch};
+</span></span><span style="display:flex;"><span>        $dist <span style="color:#f92672">+=</span> abs($curr <span style="color:#f92672">-</span> $next);
+</span></span><span style="display:flex;"><span>        $curr <span style="color:#f92672">=</span> $next;
+</span></span><span style="display:flex;"><span>    }
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> $dist;
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p><a href="https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/mohammad-anwar/raku/ch-2.raku"><strong>Source Code</strong></a></p>
+<hr>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-raku" data-lang="raku"><span style="display:flex;"><span><span style="color:#66d9ef">sub</span> <span style="color:#a6e22e">typing-distance</span>(<span style="color:#66d9ef">Str</span> $str <span style="color:#66d9ef">--&gt;</span> <span style="color:#66d9ef">Int</span>) {
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> %pos <span style="color:#f92672">=</span> &#39;<span style="color:#e6db74">qwertyuiopasdfghjklzxcvbnm</span>&#39;<span style="color:#f92672">.</span>comb<span style="color:#f92672">.</span>pairs<span style="color:#f92672">.</span>invert;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">my</span> ($curr<span style="color:#f92672">,</span> $dist) <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span><span style="color:#f92672">,</span> <span style="color:#ae81ff">0</span>;
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> $str<span style="color:#f92672">.</span>comb <span style="color:#66d9ef">-&gt;</span> $ch {
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">my</span> $next <span style="color:#f92672">=</span> %pos{$ch};
+</span></span><span style="display:flex;"><span>        $dist <span style="color:#f92672">+=</span> abs($curr <span style="color:#f92672">-</span> $next);
+</span></span><span style="display:flex;"><span>        $curr <span style="color:#f92672">=</span> $next;
+</span></span><span style="display:flex;"><span>    }
+</span></span><span style="display:flex;"><span>    $dist;
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><p><a href="https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/mohammad-anwar/python/ch-2.py"><strong>Source Code</strong></a></p>
+<hr>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">typing_distance</span>(s: str) <span style="color:#f92672">-&gt;</span> int:
+</span></span><span style="display:flex;"><span>    curr <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>    dist <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> ch <span style="color:#f92672">in</span> s:
+</span></span><span style="display:flex;"><span>        nxt <span style="color:#f92672">=</span> POS[ch]
+</span></span><span style="display:flex;"><span>        dist <span style="color:#f92672">+=</span> abs(curr <span style="color:#f92672">-</span> nxt)
+</span></span><span style="display:flex;"><span>        curr <span style="color:#f92672">=</span> nxt
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> dist
+</span></span></code></pre></div><p>Thank you <code>Team PWC</code>, once again.</p>
+<p><code>Happy Hacking!!</code></p>
+<hr>
+<h3 id="advent-calendar-2026">Advent Calendar 2026</h3>
+<hr>
+<p>Contributions to the <code>Advent Calendar</code> so far by fellow members.</p>
+<h4 id="day-1-thousand-seperatormountain-array-by-jaldhar-h-vyas">Day 1: <a href="/blog/advent-calendar-2026-12-01">Thousand Seperator/Mountain Array</a> by <code>Jaldhar H. Vyas</code>.</h4>
+<h4 id="day-2-kolakoski-wins-by-roger-bell_west">Day 2: <a href="/blog/advent-calendar-2026-12-02">Kolakoski Wins</a> by <code>Roger Bell_West</code>.</h4>
+<h4 id="day-3-stringed-max-by-arne-sommer">Day 3: <a href="/blog/advent-calendar-2026-12-03">Stringed Max</a> by <code>Arne Sommer</code>.</h4>
+<h4 id="day-4-justified-order-by-jorg-sommrey">Day 4: <a href="/blog/advent-calendar-2026-12-04">Justified Order</a> by <code>Jorg Sommrey</code>.</h4>
+<h4 id="day-5-zeckendorf-representationfind-celebrity-by-lubos-kolouch">Day 5: <a href="/blog/advent-calendar-2026-12-05">Zeckendorf Representation/Find Celebrity</a> by <code>Lubos Kolouch</code>.</h4>
+<h4 id="day-6-echo-chamber-by-bob-lied">Day 6: <a href="/blog/advent-calendar-2026-12-06">Echo Chamber</a> by <code>Bob Lied</code>.</h4>
+<h4 id="day-7-i-don-by-matthias-muth">Day 7: <a href="/blog/advent-calendar-2026-12-07">I Don&rsquo;t Lie, Sheriff!</a> by <code>Matthias Muth</code>.</h4>
+<h4 id="day-8-weird-encodings-by-peter-campbell-smith">Day 8: <a href="/blog/advent-calendar-2026-12-08">Weird encodings</a> by <code>Peter Campbell Smith</code>.</h4>
+<h4 id="day-9-are-post-alphabits-a-token-breakfast-cereal-by-marc-perry">Day 9: <a href="/blog/advent-calendar-2026-12-09">Are Post Alphabits a Token Breakfast Cereal?</a> by <code>Marc Perry</code>.</h4>
+<h4 id="day-10-count-prefixes-valid-times-by-reinier-maliepaard">Day 10: <a href="/blog/advent-calendar-2026-12-10">Count Prefixes/ Valid Times</a> by <code>Reinier Maliepaard</code>.</h4>
+<h4 id="day-11-odd-binaryconflict-events-by-w-luis-mochan">Day 11: <a href="/blog/advent-calendar-2026-12-11">Odd Binary/Conflict Events</a> by <code>W. Luis Mochan</code>.</h4>
+<h4 id="day-12-make-it-biggersmall-and-big-omega-by-abigail">Day 12: <a href="/blog/advent-calendar-2026-12-12">Make It Bigger/Small and Big Omega</a> by <code>Abigail</code>.</h4>
+<h4 id="day-13-valid-taggroup-division-by-robbie-hatley">Day 13: <a href="/blog/advent-calendar-2026-12-13">Valid Tag/Group Division</a> by <code>Robbie Hatley</code>.</h4>
+<h4 id="day-14-random-scrambles-by-david-ferrone">Day 14: <a href="/blog/advent-calendar-2026-12-14">Random Scrambles</a> by <code>David Ferrone</code>.</h4>
+<h4 id="day-15-question-the-bits-by-simon-green">Day 15: <a href="/blog/advent-calendar-2026-12-15">Question the bits</a> by <code>Simon Green</code>.</h4>
+<h4 id="day-16-rearrange-spaceslargest-substring-by-ali-moradi">Day 16: <a href="/blog/advent-calendar-2026-12-16">Rearrange Spaces/Largest Substring</a> by <code>Ali Moradi</code>.</h4>
+<h4 id="day-17-equal-listlist-division-by-thomas-kohler">Day 17: <a href="/blog/advent-calendar-2026-12-17">Equal List/List Division</a> by <code>Thomas Kohler</code>.</h4>
+<h4 id="day-18-valid-taggroup-division-by-luca-ferrari">Day 18: <a href="/blog/advent-calendar-2026-12-18">Valid Tag/Group Division</a> by <code>Luca Ferrari</code>.</h4>
+<h4 id="day-19-similar-and-nearest-but-in-no-way-clearest-by-adam-russell">Day 19: <a href="/blog/advent-calendar-2026-12-19">Similar and Nearest but in No Way Clearest</a> by <code>Adam Russell</code>.</h4>
+<h4 id="day-20-array-medianarrange-box-by-e-choroba">Day 20: <a href="/blog/advent-calendar-2026-12-20">Array Median/Arrange Box</a> by <code>E. Choroba</code>.</h4>
+<br>
+<p>Last <code>5 weeks</code> mainstream contribution stats. Thank you <code>Team PWC</code>  for your support and encouragements.</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: center"></th>
+          <th style="text-align: center"></th>
+          <th style="text-align: center"></th>
+          <th style="text-align: center"></th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: center">  <code>Week</code>  </td>
+          <td style="text-align: center">   <code>Perl</code>   </td>
+          <td style="text-align: center">   <code>Raku</code>   </td>
+          <td style="text-align: center">   <code>Blog</code>   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>400</code>   </td>
+          <td style="text-align: center">   36   </td>
+          <td style="text-align: center">   20   </td>
+          <td style="text-align: center">   11   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>401</code>   </td>
+          <td style="text-align: center">   33   </td>
+          <td style="text-align: center">   18   </td>
+          <td style="text-align: center">   11   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>402</code>   </td>
+          <td style="text-align: center">   36   </td>
+          <td style="text-align: center">   18   </td>
+          <td style="text-align: center">   10   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>403</code>   </td>
+          <td style="text-align: center">   38   </td>
+          <td style="text-align: center">   18   </td>
+          <td style="text-align: center">   12   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>404</code>   </td>
+          <td style="text-align: center">   34   </td>
+          <td style="text-align: center">   24   </td>
+          <td style="text-align: center">   9   </td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<br>
+<p>Last <code>5 weeks</code> guest contribution stats. Thank you each and every guest contributors for your time and efforts.</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: center"></th>
+          <th style="text-align: center"></th>
+          <th style="text-align: center"></th>
+          <th style="text-align: center"></th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: center">  <code>Week</code>  </td>
+          <td style="text-align: center">   <code>Guests</code>   </td>
+          <td style="text-align: center">   <code>Contributions</code>   </td>
+          <td style="text-align: center">   <code>Languages</code>   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>400</code>   </td>
+          <td style="text-align: center">   13   </td>
+          <td style="text-align: center">   51   </td>
+          <td style="text-align: center">   20   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>401</code>   </td>
+          <td style="text-align: center">   8   </td>
+          <td style="text-align: center">   28   </td>
+          <td style="text-align: center">   12   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>402</code>   </td>
+          <td style="text-align: center">   13   </td>
+          <td style="text-align: center">   67   </td>
+          <td style="text-align: center">   27   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>403</code>   </td>
+          <td style="text-align: center">   12   </td>
+          <td style="text-align: center">   74   </td>
+          <td style="text-align: center">   27   </td>
+      </tr>
+      <tr>
+          <td style="text-align: center">   <code>404</code>   </td>
+          <td style="text-align: center">   14   </td>
+          <td style="text-align: center">   88   </td>
+          <td style="text-align: center">   31   </td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h3 id="top-10-guest-languages">TOP 10 Guest Languages</h3>
+<hr>
+<p>Do you see your favourite language in the <code>Top #10</code>? If not then why not contribute regularly and make it to the top.</p>
+<pre><code> 1. Python     (4802)
+ 2. Rust       (1277)
+ 3. C          (1098)
+ 4. Haskell    (983)
+ 5. Ruby       (983)
+ 6. Lua        (961)
+ 7. C++        (772)
+ 8. Go         (749)
+ 9. JavaScript (672)
+10. Postscript (543)
+</code></pre>
+<h3 id="blogs-with-creative-title">Blogs with Creative Title</h3>
+<hr>
+<h4 id="1-totally-vowel-by-arne-sommer">1. <a href="https://raku-musings.com/totally-vowel.html">Totally Vowel</a> by Arne Sommer.</h4>
+<h4 id="2-not-found-by-jorg-sommrey">2. <a href="https://github.sommrey.de/the-bears-den/2026/12/18/ch-404.html">Not Found</a> by Jorg Sommrey.</h4>
+<h4 id="3-totally-extracted-by-matthias-muth">3. <a href="https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/matthias-muth/README.md">Totally Extracted</a> by Matthias Muth.</h4>
+<h4 id="4-404--challenge-not-found-by-packy-anderson">4. <a href="https://packy.dardan.com/b/17Q">404 – Challenge Not Found</a> by Packy Anderson.</h4>
+<h4 id="5-the-distance-through-your-vowels-by-roger-bell_west">5. <a href="https://blog.firedrake.org/archive/2026/12/The_Weekly_Challenge_404__The_Distance_Through_Your_Vowels.html">The Distance Through Your Vowels</a> by Roger Bell_West.</h4>
+<h3 id="github-repository-stats"><a href="https://github.com/manwar/perlweeklychallenge-club">GitHub</a> Repository Stats</h3>
+<hr>
+<h4 id="1-commits-52540-100">1. Commits: 52,540 (<code>+100</code>)</h4>
+<h4 id="2-pull-requests-15112-36">2. Pull Requests: 15,112 (<code>+36</code>)</h4>
+<h4 id="3-contributors-281">3. Contributors: 281</h4>
+<h4 id="4-fork-353">4. Fork: 353</h4>
+<h4 id="5-stars-221">5. Stars: 221</h4>
+<h2 id="SPONSOR">SPONSOR</h2>
+<hr>
+<p>With start of <code>Week #355</code>, we have a new sponsor <code>Marc Perry</code> until the end of year <code>2026</code>. Having said we are looking for more sponsors so that we can go back to weekly winner. If anyone interested please get in touch with us at <code>perlweeklychallenge@yahoo.com</code>. Thanks for your support in advance. You can find more informations <a href="/sponsors"><strong>here</strong></a>.</p>
+<h2 id="RECAP">RECAP</h2>
+<hr>
+<p>Quick recap of <strong><a href="/blog/recap-challenge-404">The Weekly Challenge - 404</a></strong> by <code>Mohammad Sajid Anwar</code>.</p>
+<h2 id="PERLREVIEW">PERL REVIEW</h2>
+<hr>
+<p>If you missed any past reviews then please check out the <a href="/p5-reviews"><strong>collection</strong></a>.</p>
+<h2 id="RAKUREVIEW">RAKU REVIEW</h2>
+<hr>
+<p>If you missed any past reviews then please check out the <a href="/p6-reviews"><strong>collection</strong></a>.</p>
+<h2 id="CHART">CHART</h2>
+<hr>
+<p>Please take a look at the <a href="/chart"><strong>charts</strong></a> showing interesting data.</p>
+<p>I would like to <code>THANK</code> every member of the team for their valuable suggestions. Please do share your experience with us.</p>
+<h2 id="NEWMEMBERS">NEW MEMBERS</h2>
+<hr>
+<p>Please find out <a href="/blog/how-to-contribute"><strong>How to contribute?</strong></a>, if you have any doubts.</p>
+<p>Please try the excellent tool <a href="https://github.com/saiftynet/EZPWC"><strong>EZPWC</strong></a> created by respected member <code>Saif Ahmed</code> of <strong>Team PWC</strong>.</p>
+<h2 id="GUESTS">GUESTS</h2>
+<hr>
+<p>Please check out the guest contributions for the <a href="/blog/guest-contribution/#404"><strong>Week #404</strong></a>.</p>
+<p>Please find <a href="/blog/guest-contribution"><strong>past solutions</strong></a> by respected <strong>guests</strong>. Please share your creative solutions in other languages.</p>
+<h2 id="TASK1">Task 1: Single Character Delta</h2>
+<h5 id="submitted-by-mohammad-sajid-anwar"><strong>Submitted by:</strong> <a href="https://manwar.org">Mohammad Sajid Anwar</a></h5>
+<hr>
+<p>You are given two strings, <code>$source</code> and <code>$target</code>.</p>
+<p>Write a script if you can transform <code>$source</code> into <code>$target</code> using exactly one of the following operations.</p>
+<pre><code>Insert: add one character into $source to form $target
+Delete: Remove one character from $source to form $target
+Replace: Change one character in $source to a different character to form $target
+</code></pre>
+<h4 id="example-1">Example 1</h4>
+<pre><code>Input: $source = &quot;ab&quot;
+       $target = &quot;acb&quot;
+Output: true
+
+Insert 'c' in 'ab'.
+</code></pre>
+<h4 id="example-2">Example 2</h4>
+<pre><code>Input: $source = &quot;1203&quot;
+       $target = &quot;1213&quot;
+Output: true
+
+Replace '0' with '1' in '1203'.
+</code></pre>
+<h4 id="example-3">Example 3</h4>
+<pre><code>Input: $source = &quot;a&quot;
+       $target = &quot;&quot;
+Output: true
+
+Delete 'a' from 'a'.
+</code></pre>
+<h4 id="example-4">Example 4</h4>
+<pre><code>Input: $source = &quot;cab&quot;
+       $target = &quot;ad
+Output: false
+
+Requires more than one edit.
+</code></pre>
+<h4 id="example-5">Example 5</h4>
+<pre><code>Input: $source = &quot;abc&quot;
+       $target = &quot;abc&quot;
+Output: false
+
+Zero edits needed.
+</code></pre>
+<h2 id="TASK2">Task 2: Substring Counter</h2>
+<h5 id="submitted-by-mohammad-sajid-anwar-1"><strong>Submitted by:</strong> <a href="https://manwar.org">Mohammad Sajid Anwar</a></h5>
+<hr>
+<p>You are given a string of lowercase English letters.</p>
+<p>Write a script to find the total count of contiguous non-empty substrings whose characters are all identical. Each positional occurrence of a uniform substring is counted separately by summing over every consecutive run of matching characters.</p>
+<h4 id="example-1-1">Example 1</h4>
+<pre><code>Input: $str = &quot;zzzz&quot;
+Output: 10
+
+Substrings (&quot;z&quot; × 4, &quot;zz&quot; × 3, &quot;zzz&quot; × 2, &quot;zzzz&quot; × 1) =&gt; 10.
+</code></pre>
+<h4 id="example-2-1">Example 2</h4>
+<pre><code>Input: $str = &quot;abcd&quot;
+Output: 4
+
+Substrings (&quot;a&quot;, &quot;b&quot;, &quot;c&quot;, &quot;d&quot;) have one distinct letter =&gt; 4.
+</code></pre>
+<h4 id="example-3-1">Example 3</h4>
+<pre><code>Input: $str = &quot;xxyyxx&quot;
+Output: 9
+
+Substrings (&quot;xx&quot;, &quot;yy&quot;, &quot;xx&quot;) have lengths 2, 2, and 2.
+Each contributes (2 x 3)/2 = 3 substrings =&gt; 3 + 3 + 3 = 9.
+</code></pre>
+<h4 id="example-4-1">Example 4</h4>
+<pre><code>Input: $str = &quot;bbbabbb&quot;
+Output: 13
+
+&quot;bbb&quot; (3 -&gt; 6 substrings)
+&quot;a&quot; (1 -&gt; 1 substring)
+&quot;bbb&quot; (3 -&gt; 6 substrings)
+6 + 1 + 6 = 13
+</code></pre>
+<h4 id="example-5-1">Example 5</h4>
+<pre><code>Input: $str = &quot;m&quot;
+Output: 1
+</code></pre>
+<hr>
+<p>By submitting a response to the challenge you agree that your name or pseudonym, any photograph you supply and any other personal information contained in your submission may be published on this website and the associated mobile app. Last date to submit the solution <code>23:59 (UK Time) Sunday 27th December 2026</code>.</p>
+
+    </article>
+    
+    <div class="post-tags">
+        <span class="post-tags-label">Tags</span>
+        
+        <a href="https://theweeklychallenge.org/tags/perl" class="post-tag">Perl</a>
+        
+        <a href="https://theweeklychallenge.org/tags/raku" class="post-tag">Raku</a>
+        
+        <a href="https://theweeklychallenge.org/tags/challenge" class="post-tag">Challenge</a>
+        
+    </div>
+    
+    <div class="related-posts">
+    <h3 class="related-posts-title">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+             stroke-linejoin="round" aria-hidden="true">
+            <path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/>
+            <polyline points="13 2 13 9 20 9"/>
+        </svg>
+        Related Posts
+    </h3>
+    <div class="related-posts-grid">
+        <a class="related-post-card" href="/blog/perl-weekly-challenge-404/">
+            <span class="related-post-section">blog</span>
+            <span class="related-post-title">The Weekly Challenge - 404</span>
+            <span class="related-post-tags">
+                <span class="related-post-tag">Perl</span>
+                <span class="related-post-tag">Raku</span>
+                <span class="related-post-tag">Challenge</span>
+            </span>
+            <span class="related-post-date">14 Dec 2026</span>
+        </a>
+        <a class="related-post-card" href="/blog/perl-weekly-challenge-403/">
+            <span class="related-post-section">blog</span>
+            <span class="related-post-title">The Weekly Challenge - 403</span>
+            <span class="related-post-tags">
+                <span class="related-post-tag">Perl</span>
+                <span class="related-post-tag">Raku</span>
+                <span class="related-post-tag">Challenge</span>
+            </span>
+            <span class="related-post-date">7 Dec 2026</span>
+        </a>
+        <a class="related-post-card" href="/blog/perl-weekly-challenge-402/">
+            <span class="related-post-section">blog</span>
+            <span class="related-post-title">The Weekly Challenge - 402</span>
+            <span class="related-post-tags">
+                <span class="related-post-tag">Perl</span>
+                <span class="related-post-tag">Raku</span>
+                <span class="related-post-tag">Challenge</span>
+            </span>
+            <span class="related-post-date">30 Nov 2026</span>
+        </a>
+    </div>
+</div>
+
+    
+<nav class="post-nav" aria-label="Post navigation">
+  <div class="post-nav-inner">
+    <a class="post-nav-item post-nav-prev" href="/blog/perl-weekly-challenge-404/">
+      <span class="post-nav-label">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+             stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+        Previous
+      </span>
+      <span class="post-nav-title">The Weekly Challenge - 404</span>
+    </a>
+    <div class="post-nav-item post-nav-next post-nav-empty"></div>
+  </div>
+</nav>
+
+
+    
+    
+    
+    <div class="disqus-wrap">
+        <button class="disqus-load-btn" id="disqus-load-btn" onclick="loadDisqus()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            Load Comments
+        </button>
+        <div id="disqus_thread" style="display:none"></div>
+    </div>
+    <script>
+    function loadDisqus() {
+        document.getElementById('disqus-load-btn').style.display = 'none';
+        document.getElementById('disqus_thread').style.display = 'block';
+        var d = document, s = d.createElement('script');
+        s.src = 'https://theweeklychallenge.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+        window.disqus_config = function() {
+            this.page.url = 'https:\/\/theweeklychallenge.org\/blog\/perl-weekly-challenge-405\/';
+            this.page.identifier = 'ae46a9732db9a2f3be256daf6b1a7bed';
+        };
+    }
+    </script>
+    
+    
+</div>
+<script>
+(function() {
+    var toc = document.getElementById('table-of-contents');
+    if (!toc) return;
+
+    
+    var el = toc.nextElementSibling;
+    if (el && el.tagName === 'HR') el = el.nextElementSibling;
+
+    var h3s = [];
+    while (el && el.tagName === 'H3') {
+        h3s.push(el);
+        el = el.nextElementSibling;
+    }
+    if (!h3s.length) return;
+
+    
+    var taskLinks  = [];
+    var otherLinks = [];
+    h3s.forEach(function(h3) {
+        var a = h3.querySelector('a');
+        if (!a) return;
+        if (/^TASK/i.test(a.textContent.trim())) taskLinks.push(a);
+        else otherLinks.push(a);
+        h3.remove();
+    });
+
+    var row1 = document.createElement('div');
+    row1.className = 'toc-pill-row toc-row-main';
+    otherLinks.forEach(function(a) { row1.appendChild(a); });
+
+    var row2 = document.createElement('div');
+    row2.className = 'toc-pill-row toc-row-tasks';
+    taskLinks.forEach(function(a) { row2.appendChild(a); });
+
+    
+    var hr = toc.nextElementSibling;
+    var insertAfter = (hr && hr.tagName === 'HR') ? hr : toc;
+    insertAfter.after(row2);
+    insertAfter.after(row1);
+})();
+</script>
+
+    </main>
+    <footer class="twc-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span class="footer-title">The Weekly <span style="color:var(--accent)">Challenge</span></span>
+            <p class="footer-tagline">
+                <span class="tq-you">You</span>
+                <span class="tq-dont">don't</span>
+                <span class="tq-have">have &nbsp; to</span>
+                <span class="tq-be">be</span>
+                <span class="tq-expert">an &nbsp; expert</span>
+            </p>
+
+            <div class="footer-app">
+               <a href="https://play.google.com/store/apps/details?id=org.theweeklychallenge.app"
+                  target="_blank" rel="noopener" class="footer-app-inner" title="Get it on Google Play">
+                  <div class="footer-qr-wrap">
+                    <img src="/images/qrcode.png" alt="QR code — The Weekly Challenge Android app" class="footer-qr" />
+                  </div>
+                  <div class="footer-app-text">
+                    <span class="footer-app-label">Get the app</span>
+                    <span class="footer-app-sub">Scan to download on Android</span>
+                  </div>
+               </a>
+            </div>
+
+        </div>
+        <div class="footer-nav-groups">
+            
+            <div class="footer-group">
+                <span class="footer-group-title">Community</span>
+                <a href="https://theweeklychallenge.org/champions" class="footer-link">Champions</a>
+                <a href="https://theweeklychallenge.org/guests" class="footer-link">Guests</a>
+                <a href="https://theweeklychallenge.org/regulars" class="footer-link">Regulars</a>
+            </div>
+            
+            <div class="footer-group">
+                <span class="footer-group-title">This Week</span>
+                <a href="https://theweeklychallenge.org/challenges" class="footer-link">Challenges</a>
+                <a href="https://theweeklychallenge.org/chart" class="footer-link">Chart</a>
+                <a href="https://theweeklychallenge.org/guest-contributions" class="footer-link">Guest Contributions</a>
+            </div>
+            
+            <div class="footer-group">
+                <span class="footer-group-title">Reviews</span>
+                <a href="https://theweeklychallenge.org/p5-reviews" class="footer-link">Perl</a>
+                <a href="https://theweeklychallenge.org/p6-reviews" class="footer-link">Raku</a>
+                <a href="https://theweeklychallenge.org/recaps" class="footer-link">Recaps</a>
+            </div>
+            
+            <div class="footer-group">
+                <span class="footer-group-title">Info</span>
+                <a href="https://theweeklychallenge.org/about" class="footer-link">About</a>
+                <a href="https://theweeklychallenge.org/tags" class="footer-link">Tags</a>
+                <a href="https://theweeklychallenge.org/sponsors" class="footer-link">Sponsors</a>
+                <a href="https://theweeklychallenge.org/faq" class="footer-link">FAQ</a>
+                <a href="https://theweeklychallenge.org/contact" class="footer-link">Contact</a>
+                <a href="https://theweeklychallenge.org/rss.xml" class="footer-link">RSS Feed</a>
+                <a href="https://theweeklychallenge.org/privacy-policy" class="footer-link">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="footer-social">
+            
+            <a href="https://github.com/manwar" target="_blank" rel="noopener" class="social-btn" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            
+            
+            <a href="https://twitter.com/cpan_author" target="_blank" rel="noopener" class="social-btn" title="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+            
+            
+            <a href="http://www.linkedin.com/in/mohammadanwar" target="_blank" rel="noopener" class="social-btn" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            
+            <a href="https://fosstodon.org/@manwar" target="_blank" rel="noopener me" class="social-btn" title="Mastodon">
+                <i class="fab fa-mastodon"></i>
+            </a>
+            <a href="https://manwar.org" target="_blank" rel="noopener" class="social-btn social-btn-web" title="manwar.org">
+                <i class="fas fa-globe"></i>
+            </a>
+        </div>
+
+    </div>
+    <div class="footer-bottom">
+        <span>© 2019 - 2026 The Weekly Challenge. Built with ❤️ for Perl.</span>
+    </div>
+</footer>
+
+    <script src="https://theweeklychallenge.org/js/twc.js"></script>
+    
+
+<button id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+</button>
+
+<style>
+#back-to-top {
+    position: fixed;
+    bottom: 32px;
+    right: 32px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #0b0e14;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(34,211,238,0.35);
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity .25s, transform .25s;
+    pointer-events: none;
+    z-index: 999;
+}
+#back-to-top.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+#back-to-top:hover {
+    background: var(--text);
+    box-shadow: 0 6px 24px rgba(34,211,238,0.5);
+}
+#back-to-top svg { width: 20px; height: 20px; }
+</style>
+
+<script>
+(function() {
+    var btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', function() {
+        btn.classList.toggle('visible', window.scrollY > 400);
+    }, { passive: true });
+    btn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+})();
+</script>
+
+</body>
+</html>
