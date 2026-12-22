@@ -1,6 +1,6 @@
 ---
 title: "RECAP - The Weekly Challenge - 404"
-date: 2026-12-21T00:00:00+00:00
+date: 2026-12-22T00:00:00+00:00
 description: "Quick recap of The Weekly Challenge - 404."
 type: post
 image: images/blog/recap-challenge-404.jpg
@@ -48,7 +48,7 @@ Following members shared solutions to both tasks in `Perl` and `Raku` as well as
 
 <br>
 
-#### 1. Perl: 20917 (65%)
+#### 1. Perl: 20920 (65%)
 #### 2. Raku: 11156 (35%)
 #### 3. Blog: 7649
 
@@ -57,9 +57,9 @@ Following members shared solutions to both tasks in `Perl` and `Raku` as well as
 ## CONTRIBUTION STATS {#CONTRIBUTIONSTATS}
 ***
 
-The total contributions in the week is `71`. Well done **Team PWC**. I would also like to thank `Raku` contributors for catching up.
+The total contributions in the week is `74`. Well done **Team PWC**. I would also like to thank `Raku` contributors for catching up.
 
-#### 1. Perl: 36
+#### 1. Perl: 39
 #### 2. Raku: 24
 #### 3. Blog: 11
 
@@ -316,60 +316,60 @@ The total contributions in the week is `71`. Well done **Team PWC**. I would als
     Go (3).
 #### 124. Mohammad Khalid Anwar (3)
     C++ (1), PHP (1), Python (1).
-#### 125. Ryan Thompson (3)
+#### 125. Ronald Schmidt (3)
+    JavaScript (2), Luan (1).
+#### 126. Ryan Thompson (3)
     C (1), Python (2).
-#### 126. Carlos Oliveira (2)
+#### 127. Carlos Oliveira (2)
     C (2).
-#### 127. Daniel Mita (2)
+#### 128. Daniel Mita (2)
     Go (1), JavaScript (1).
-#### 128. Dorian 'vxern' Oszczeda (2)
+#### 129. Dorian 'vxern' Oszczeda (2)
     Uiua (2).
-#### 129. Humberto Massa (2)
+#### 130. Humberto Massa (2)
     C++ (2).
-#### 130. John Chambers (2)
+#### 131. John Chambers (2)
     Bash (2).
-#### 131. Kaushik Tunuguntla (2)
+#### 132. Kaushik Tunuguntla (2)
     Python (2).
-#### 132. Mariano Ortega (2)
+#### 133. Mariano Ortega (2)
     Java (2).
-#### 133. Mark Anderson (2)
+#### 134. Mark Anderson (2)
     PowerShell (2).
-#### 134. Mark Senn (2)
+#### 135. Mark Senn (2)
     Wolfram (2).
-#### 135. Piotr Kolasinski (2)
+#### 136. Piotr Kolasinski (2)
     Python (2).
-#### 136. Richard Loveland (2)
+#### 137. Richard Loveland (2)
     K (2).
-#### 137. Ruth Holloway (2)
+#### 138. Ruth Holloway (2)
     COBOL (2).
-#### 138. Tejas (2)
+#### 139. Tejas (2)
     C++ (2).
-#### 139. Aaryan Rastogi (1)
+#### 140. Aaryan Rastogi (1)
     JavaScript (1).
-#### 140. Avery Adams (1)
+#### 141. Avery Adams (1)
     Python (1).
-#### 141. Chazzka (1)
+#### 142. Chazzka (1)
     Coconut (1).
-#### 142. Christian Jaeger (1)
+#### 143. Christian Jaeger (1)
     Haskell (1).
-#### 143. Daniel Aberger (1)
+#### 144. Daniel Aberger (1)
     Go (1).
-#### 144. Darren Bottin (1)
+#### 145. Darren Bottin (1)
     Prolog (1).
-#### 145. David Schwartz (1)
+#### 146. David Schwartz (1)
     Python (1).
-#### 146. Gurunandan Bhat (1)
+#### 147. Gurunandan Bhat (1)
     Go (1).
-#### 147. Jaldhar H. Vyas (1)
+#### 148. Jaldhar H. Vyas (1)
     C++ (1).
-#### 148. Maxim Kolodyazhny (1)
+#### 149. Maxim Kolodyazhny (1)
     Elixir (1).
-#### 149. Robbie Hatley (1)
+#### 150. Robbie Hatley (1)
     C (1).
-#### 150. Roman Kotelnikov (1)
+#### 151. Roman Kotelnikov (1)
     J (1).
-#### 151. Ronald Schmidt (1)
-    JavaScript (1).
 #### 152. Stephen G. Lynn (1)
     Julia (1).
 
@@ -378,14 +378,14 @@ The total contributions in the week is `71`. Well done **Team PWC**. I would als
 ## LANGUAGES {#LANGUAGES}
 ***
 
-    Python (4802), Rust (1277), C (1098), Haskell (983), Ruby (983), Lua (961), C++ (772), Go (749), JavaScript (672), Postscript (543), Java (534), BQN (526), Kotlin (504), Tcl (383), Scala (369), Julia (326), PostgreSQL (301), Elixir (262), Prolog (260), APL (246), Bash (245), Crystal (241), Node.js (234), Awk (231), Clojure (202), Nim (198), Pascal (166), Modula 3 (156), J (147), Typst (126), Uiua (124), R (123), BASIC (106), D (103), Erlang (100), Forth (98), Bc (92), Lisp (83), Scheme (70), Excel VBA (63), Gleam (53), PHP (51), Oberon (49), Dart (46), K (44), Befunge-93 (43), Swift (41), Ada (38), OCaml (35), Fortran (33), Sed (30), F# (29), Rexx (29), Standard ML (28), C3 (26), SQL (24), Kap (22), Racket (22), COBOL (20), Ring (20), C Shell (19), M4 (18), Elm (15), MMIX (14), Odin (14), PowerShell (13), Brainfuck (12), Nelua (12), PicoLisp (12), Hy (11), Zig (11), C# (10), Smalltalk (9), Fennel (8), Ploki (8), Factor (6), Hare (6), TypeScript (6), WebAssembly (6), Coconut (4), Emacs Lisp (4), Groovy (4), Miranda (4), Nu (4), CESIL (3), CUDA (3), Fish (3), Gembase (3), Janet (3), Logo (3), Nuweb (3), Octave (3), Retro (3), Roc (3), V (3), Dc (2), GP (2), HTML (2), Haxe (2), Idris (2), Jai (2), Korn Shell (2), Maxima (2), Myrddin (2), Nix (2), Wolfram (2), YaBasic (2), Bourne Shell (1), Chef (1), GNAT (1), IO (1), Javascript (1), Jello (1), Jelly (1), Mumps (1), Node (1), Ook (1), SVG (1), Typescript (1), VBA (1), Visual BASIC (1), XSLT (1).
+    Python (4802), Rust (1277), C (1098), Haskell (983), Ruby (983), Lua (961), C++ (772), Go (749), JavaScript (673), Postscript (543), Java (534), BQN (526), Kotlin (504), Tcl (383), Scala (369), Julia (326), PostgreSQL (301), Elixir (262), Prolog (260), APL (246), Bash (245), Crystal (241), Node.js (234), Awk (231), Clojure (202), Nim (198), Pascal (166), Modula 3 (156), J (147), Typst (126), Uiua (124), R (123), BASIC (106), D (103), Erlang (100), Forth (98), Bc (92), Lisp (83), Scheme (70), Excel VBA (63), Gleam (53), PHP (51), Oberon (49), Dart (46), K (44), Befunge-93 (43), Swift (41), Ada (38), OCaml (35), Fortran (33), Sed (30), F# (29), Rexx (29), Standard ML (28), C3 (26), SQL (24), Kap (22), Racket (22), COBOL (20), Ring (20), C Shell (19), M4 (18), Elm (15), MMIX (14), Odin (14), PowerShell (13), Brainfuck (12), Nelua (12), PicoLisp (12), Hy (11), Zig (11), C# (10), Smalltalk (9), Fennel (8), Ploki (8), Factor (6), Hare (6), TypeScript (6), WebAssembly (6), Coconut (4), Emacs Lisp (4), Groovy (4), Miranda (4), Nu (4), CESIL (3), CUDA (3), Fish (3), Gembase (3), Janet (3), Logo (3), Nuweb (3), Octave (3), Retro (3), Roc (3), V (3), Dc (2), GP (2), HTML (2), Haxe (2), Idris (2), Jai (2), Korn Shell (2), Maxima (2), Myrddin (2), Nix (2), Wolfram (2), YaBasic (2), Bourne Shell (1), Chef (1), GNAT (1), IO (1), Javascript (1), Jello (1), Jelly (1), Luan (1), Mumps (1), Node (1), Ook (1), SVG (1), Typescript (1), VBA (1), Visual BASIC (1), XSLT (1).
 
 <br>
 
 ## CENTURION CLUB {#CENTURIONCLUB}
 ***
 
-    Jaldhar H. Vyas (3980), Luca Ferrari (3710), Roger Bell_West (3690), Laurent Rosenfeld (2906), Arne Sommer (2722), Athanasius (2700), Ulrich Rieke (2554), Lubos Kolouch (2218), Jorg Sommrey (1966), W. Luis Mochan (1834), Flavio Poletti (1716), E. Choroba (1708), Simon Green (1644), Packy Anderson (1582), Thomas Kohler (1578), Peter Campbell Smith (1564), Dave Jacoby (1500), Paulo Custodio (1476), Adam Russell (1458), Mark Anderson (1384), Colin Crain (1336), Ali Moradi (1240), Bob Lied (1216), Feng Chang (1202), Robbie Hatley (1184), Matthias Muth (1044), David Ferrone (1044), Mohammad Sajid Anwar (1014), Jan Krnavek (972), Niels van Dijke (948), Wanderdoc (938), Robert Ransbottom (912), Cheok-Yin Fung (892), James Smith (882), Peter Meszaros (876), Duncan C. White (794), Matthew Neleigh (780), Abigail (690), Bruce Gray (674), Stuart Little (644), Simon Proctor (632), Reinier Maliepaard (628), Robert DiCicco (574), Kjetil Skotheim (508), BarrOff (492), Stephen G. Lynn (478), Javier Luque (460), Ryan Thompson (460), Ruben Westerberg (452), Andrew Shitov (372), Pete Houston (360), Joelle Maslak (318), Steven Wilson (286), Andrezgz (264), Andreas Mahnke (252), Yet Ebreo (222), Alexander Pankoff (220), Walt Mankowski (210), Markus Holzer (198), Solathian (198), Myoungjin Jeon (192), Noud Aldenhoven (188), Marton Polgar (182), Avery Adams (176), David Smith (176), Kevin Colyer (176), Nelo Tovar (176), Aaron Smith (174), Duane Powell (164), Kian-Meng Ang (162), Mark Senn (156), Mariano Spadaccini (156), Yitzchak Scott-Thoennes (156), Humberto Massa (148), Dave Cross (140), Shahed Nooshmand (140), Andinus (132), Pip Stuart (132), Cristina Heredia (126), Joan Mimosinnet (120), Kang-min Liu (118), Santiago Leyva (118), Julio de Castro (116), Matt Martini (116), Saif Ahmed (114), Gustavo Chaves (112), Vinod Kumar K (108), Alicia Bielsa (106), Burkhard Nickels (106), Nuno Vieira (104).
+    Jaldhar H. Vyas (3980), Luca Ferrari (3710), Roger Bell_West (3690), Laurent Rosenfeld (2906), Arne Sommer (2722), Athanasius (2700), Ulrich Rieke (2554), Lubos Kolouch (2218), Jorg Sommrey (1966), W. Luis Mochan (1834), Flavio Poletti (1716), E. Choroba (1708), Simon Green (1644), Packy Anderson (1582), Thomas Kohler (1578), Peter Campbell Smith (1564), Dave Jacoby (1500), Paulo Custodio (1476), Adam Russell (1458), Mark Anderson (1384), Colin Crain (1336), Ali Moradi (1240), Bob Lied (1216), Feng Chang (1202), Robbie Hatley (1184), Matthias Muth (1044), David Ferrone (1044), Mohammad Sajid Anwar (1014), Jan Krnavek (972), Niels van Dijke (952), Wanderdoc (938), Robert Ransbottom (912), Cheok-Yin Fung (892), James Smith (882), Peter Meszaros (876), Duncan C. White (794), Matthew Neleigh (780), Abigail (690), Bruce Gray (674), Stuart Little (644), Simon Proctor (632), Reinier Maliepaard (628), Robert DiCicco (574), Kjetil Skotheim (508), BarrOff (492), Stephen G. Lynn (478), Javier Luque (460), Ryan Thompson (460), Ruben Westerberg (452), Andrew Shitov (372), Pete Houston (360), Joelle Maslak (318), Steven Wilson (286), Andrezgz (264), Andreas Mahnke (252), Yet Ebreo (222), Alexander Pankoff (220), Walt Mankowski (210), Markus Holzer (198), Solathian (198), Myoungjin Jeon (192), Noud Aldenhoven (188), Marton Polgar (182), Avery Adams (176), David Smith (176), Kevin Colyer (176), Nelo Tovar (176), Aaron Smith (174), Duane Powell (164), Kian-Meng Ang (162), Mark Senn (156), Mariano Spadaccini (156), Yitzchak Scott-Thoennes (156), Humberto Massa (148), Dave Cross (140), Shahed Nooshmand (140), Andinus (132), Pip Stuart (132), Cristina Heredia (126), Joan Mimosinnet (120), Kang-min Liu (118), Santiago Leyva (118), Julio de Castro (116), Matt Martini (116), Saif Ahmed (114), Gustavo Chaves (112), Vinod Kumar K (108), Alicia Bielsa (106), Burkhard Nickels (106), Nuno Vieira (104).
 
 <br>
 
@@ -458,6 +458,14 @@ Please checkout the technical class of **Andrew**'s **Raku** Knowledge. You can 
 
 ***
 
+### Niels van Dijke
+![Niels van Dijke](/images/team/perlboy1967.jpg)
+
+[[**PERL #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/perlboy1967/perl/ch-1.pl)]
+[[**PERL #2**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/perlboy1967/perl/ch-2.pl)]
+
+***
+
 ### Peter Meszaros
 ![Peter Meszaros](/images/team/peter-meszaros.jpg)
 
@@ -482,6 +490,13 @@ Please checkout the technical class of **Andrew**'s **Raku** Knowledge. You can 
 [[**PERL #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/robbie-hatley/perl/ch-1.pl)]
 [[**PERL #2**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/robbie-hatley/perl/ch-2.pl)]
 [[**BLOG #1**](https://hatley-software.blogspot.com/2026/12/robbie-hatleys-solutions-in-perl-for_01211366938.html)]
+
+***
+
+### Ronald Schmidt
+![Ronald Schmidt](/images/team/user.jpg)
+
+[[**PERL #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-404/ronaldws345/perl/ch-1.pl)]
 
 ***
 
