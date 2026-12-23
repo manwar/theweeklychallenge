@@ -9,7 +9,7 @@ tags: ["Raku"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 21**](/blog/advent-calendar-2026-12-21) &nbsp; | &nbsp; **Day 22** &nbsp; |
+### | &nbsp; [**Day 21**](/blog/advent-calendar-2026-12-21) &nbsp; | &nbsp; **Day 22** &nbsp; | &nbsp; [**Day 23**](/blog/advent-calendar-2026-12-23) &nbsp; |
 ***
 
 The gift is presented by `Arne Sommer`. Today he is talking about his solution to [**The Weekly Challenge - 380**](/blog/perl-weekly-challenge-380). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://raku-musings.com/reverse-sum.html).
