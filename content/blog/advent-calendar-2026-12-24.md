@@ -4,12 +4,12 @@ date: 2026-12-24T00:00:00+00:00
 description: "Advent Calendar - December 24, 2026."
 type: post
 image: images/blog/2026-12-24.jpg
-author: Jorg Sommrey
+author: Arne Sommer
 tags: ["Perl", "J"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 23**](/blog/advent-calendar-2026-12-23) &nbsp; | &nbsp; **Day 24** &nbsp; |
+### | &nbsp; [**Day 23**](/blog/advent-calendar-2026-12-23) &nbsp; | &nbsp; **Day 24** &nbsp; | &nbsp; [**Day 25**](/blog/advent-calendar-2026-12-25) &nbsp; |
 ***
 
 The gift is presented by `Jorg Sommrey`. Today he is talking about his solution to [**The Weekly Challenge - 382**](/blog/perl-weekly-challenge-382). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://github.sommrey.de/the-bears-den/2026/07/17/ch-382.html).
