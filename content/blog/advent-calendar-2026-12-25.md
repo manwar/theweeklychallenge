@@ -57,7 +57,7 @@ Let's look at guest contributions now.
 
 So the increase is **2.20%**, not bad.
 
-TOP 10 overall guest contributions as of today (**25th Dec**):
+**TOP 10** overall guest contributions as of today (**25th Dec**):
 
      1. Python     (4816)
      2. Rust       (1281)
