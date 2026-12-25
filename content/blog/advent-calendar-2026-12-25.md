@@ -16,7 +16,7 @@ tags: ["Perl", "Raku"]
 
 Finally we are nearly the end of holiday season. For most of us, it is the time to be with your loved ones. Being a muslim, I never celebrate **Christmas** but enjoy fun time with friends.
 
-Three years ago, I lost my **Mom** on **24th Dec**. Ever since, I stay low during this festive season.
+Three years ago, I lost my **Mom** on **24th Dec** three years ago. Ever since, I stay low during this festive season.
 
 It is really tough for me to run the **Advent Calendar** in this month but I had no choice. Luckly I managed to get to the end of it. Those who know me, I don't blog about my contribution to the weekly challenge. But for advent calendar, I had to do the last day of the calendar to keep the tradition.
 
