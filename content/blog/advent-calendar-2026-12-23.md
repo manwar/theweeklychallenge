@@ -4,12 +4,12 @@ date: 2026-12-23T00:00:00+00:00
 description: "Advent Calendar - December 23, 2026."
 type: post
 image: images/blog/2026-12-23.jpg
-author: Arne Sommer
+author: Roger Bell_West
 tags: ["Raku", "PostScript"]
 ---
 
 ## [**Advent Calendar 2026**](/blog/advent-calendar-2026)
-### | &nbsp; [**Day 22**](/blog/advent-calendar-2026-12-22) &nbsp; | &nbsp; **Day 23** &nbsp; |
+### | &nbsp; [**Day 22**](/blog/advent-calendar-2026-12-22) &nbsp; | &nbsp; **Day 23** &nbsp; | &nbsp; [**Day 24**](/blog/advent-calendar-2026-12-24) &nbsp; |
 ***
 
 The gift is presented by `Roger Bell_West`. Today he is talking about his solution to [**The Weekly Challenge - 381**](/blog/perl-weekly-challenge-381). This is re-produced for `Advent Calendar 2026` from the original [**post**](https://blog.firedrake.org/archive/2026/07/The_Weekly_Challenge_381__Same_Element__Different_Column.html).
