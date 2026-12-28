@@ -49,7 +49,7 @@ Following members shared solutions to both tasks in `Perl` and `Raku` as well as
 <br>
 
 #### 1. Perl: 20963 (65%)
-#### 2. Raku: 11188 (35%)
+#### 2. Raku: 11189 (35%)
 #### 3. Blog: 7665
 
 <br>
@@ -57,10 +57,10 @@ Following members shared solutions to both tasks in `Perl` and `Raku` as well as
 ## CONTRIBUTION STATS {#CONTRIBUTIONSTATS}
 ***
 
-The total contributions in the week is `66`. Well done **Team PWC**. I would also like to thank `Raku` contributors for catching up.
+The total contributions in the week is `67`. Well done **Team PWC**. I would also like to thank `Raku` contributors for catching up.
 
 #### 1. Perl: 33
-#### 2. Raku: 22
+#### 2. Raku: 23
 #### 3. Blog: 11
 
 <br>
@@ -140,8 +140,8 @@ The total contributions in the week is `66`. Well done **Team PWC**. I would als
     Bash (67).
 #### 36. Marton Polgar (64)
     Groovy (4), PHP (10), Prolog (50).
-#### 37. Jorge Morales (62)
-    Gleam (9), Haskell (31), Python (2), Racket (2), Ruby (4), Rust (2), Uiua (12).
+#### 37. Jorge Morales (63)
+    Crystal (1), Gleam (9), Haskell (31), Python (2), Racket (2), Ruby (4), Rust (2), Uiua (12).
 #### 38. Stephen G Lynn (59)
     Julia (46), Python (13).
 #### 39. Thomas Kohler (54)
@@ -378,7 +378,7 @@ The total contributions in the week is `66`. Well done **Team PWC**. I would als
 ## LANGUAGES {#LANGUAGES}
 ***
 
-    Python (4820), Rust (1281), C (1102), Ruby (989), Haskell (985), Lua (967), C++ (774), Go (753), JavaScript (676), Postscript (545), Java (534), BQN (526), Kotlin (506), Tcl (389), Scala (371), Julia (326), PostgreSQL (301), Elixir (264), Prolog (260), Bash (247), APL (246), Crystal (243), Node.js (236), Awk (235), Clojure (202), Nim (198), Pascal (166), Modula 3 (158), J (147), Typst (128), Uiua (124), R (123), BASIC (106), D (105), Erlang (102), Forth (98), Bc (92), Lisp (83), Scheme (70), Excel VBA (63), Gleam (55), PHP (51), Oberon (49), Dart (46), Befunge-93 (44), K (44), Swift (41), Ada (38), OCaml (35), Fortran (33), Sed (32), Rexx (31), F# (29), Standard ML (28), C3 (26), SQL (24), Kap (22), Racket (22), COBOL (20), Ring (20), C Shell (19), M4 (18), Odin (16), Elm (15), MMIX (14), PowerShell (13), Brainfuck (12), Nelua (12), PicoLisp (12), Hy (11), Zig (11), C# (10), Smalltalk (9), Fennel (8), Hare (8), Ploki (8), Factor (6), TypeScript (6), WebAssembly (6), Coconut (4), Emacs Lisp (4), Groovy (4), Jai (4), Miranda (4), Nu (4), CESIL (3), CUDA (3), Fish (3), Gembase (3), Janet (3), Logo (3), Nuweb (3), Octave (3), Retro (3), Roc (3), V (3), Dc (2), GP (2), HTML (2), Haxe (2), Idris (2), Korn Shell (2), Luan (2), Maxima (2), Myrddin (2), Nix (2), Wolfram (2), YaBasic (2), Bourne Shell (1), Chef (1), GNAT (1), IO (1), Javascript (1), Jello (1), Jelly (1), Mumps (1), Node (1), Ook (1), SVG (1), Typescript (1), VBA (1), Visual BASIC (1), XSLT (1).
+    Python (4820), Rust (1281), C (1102), Ruby (989), Haskell (985), Lua (967), C++ (774), Go (753), JavaScript (676), Postscript (545), Java (534), BQN (526), Kotlin (506), Tcl (389), Scala (371), Julia (326), PostgreSQL (301), Elixir (264), Prolog (260), Bash (247), APL (246), Crystal (244), Node.js (236), Awk (235), Clojure (202), Nim (198), Pascal (166), Modula 3 (158), J (147), Typst (128), Uiua (124), R (123), BASIC (106), D (105), Erlang (102), Forth (98), Bc (92), Lisp (83), Scheme (70), Excel VBA (63), Gleam (55), PHP (51), Oberon (49), Dart (46), Befunge-93 (44), K (44), Swift (41), Ada (38), OCaml (35), Fortran (33), Sed (32), Rexx (31), F# (29), Standard ML (28), C3 (26), SQL (24), Kap (22), Racket (22), COBOL (20), Ring (20), C Shell (19), M4 (18), Odin (16), Elm (15), MMIX (14), PowerShell (13), Brainfuck (12), Nelua (12), PicoLisp (12), Hy (11), Zig (11), C# (10), Smalltalk (9), Fennel (8), Hare (8), Ploki (8), Factor (6), TypeScript (6), WebAssembly (6), Coconut (4), Emacs Lisp (4), Groovy (4), Jai (4), Miranda (4), Nu (4), CESIL (3), CUDA (3), Fish (3), Gembase (3), Janet (3), Logo (3), Nuweb (3), Octave (3), Retro (3), Roc (3), V (3), Dc (2), GP (2), HTML (2), Haxe (2), Idris (2), Korn Shell (2), Luan (2), Maxima (2), Myrddin (2), Nix (2), Wolfram (2), YaBasic (2), Bourne Shell (1), Chef (1), GNAT (1), IO (1), Javascript (1), Jello (1), Jelly (1), Mumps (1), Node (1), Ook (1), SVG (1), Typescript (1), VBA (1), Visual BASIC (1), XSLT (1).
 
 <br>
 
@@ -465,13 +465,6 @@ Please checkout the technical class of **Andrew**'s **Raku** Knowledge. You can 
 [[**PERL #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-405/robbie-hatley/perl/ch-1.pl)]
 [[**PERL #2**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-405/robbie-hatley/perl/ch-2.pl)]
 [[**BLOG #1**](https://hatley-software.blogspot.com/2026/12/robbie-hatleys-solutions-in-perl-for_02045025626.html)]
-
-***
-
-### Ronald Schmidt
-![Ronald Schmidt](/images/team/user.jpg)
-
-[[**PERL #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-405/ronaldws345/perl/ch-1.pl)]
 
 ***
 
@@ -585,6 +578,14 @@ Please checkout the technical class of **Andrew**'s **Raku** Knowledge. You can 
 [[**RAKU #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-405/roger-bell-west/raku/ch-1.p6)]
 [[**RAKU #2**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-405/roger-bell-west/raku/ch-2.p6)]
 [[**BLOG #1**](https://blog.firedrake.org/archive/2026/12/The_Weekly_Challenge_405__Single_Delta_Character_Counter.html)]
+
+***
+
+### Ronald Schmidt
+![Ronald Schmidt](/images/team/user.jpg)
+
+[[**PERL #1**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-405/ronaldws345/perl/ch-1.pl)]
+[[**RAKU #2**](https://github.com/manwar/perlweeklychallenge-club/blob/master/challenge-405/ronaldws345/raku/ch-2.raku)]
 
 ***
 
