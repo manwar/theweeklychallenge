@@ -322,7 +322,7 @@ Write a script to find out if there exists an index `i` such that the given stri
     Input: $str = "aa"
     Output: true
 
-    Split at i = 0: Left "b" = 2, Right "b" = 2
+    Split at i = 0: Left "a" = 2, Right "a" = 2
 
 #### Example 2
 
