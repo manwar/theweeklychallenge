@@ -3,7 +3,7 @@ title: "Advent Calendar - December 20, 2024"
 date: 2024-12-20T00:00:00+00:00
 description: "Advent Calendar - December 20, 2024."
 type: post
-image: images/blog/2024-12-20.jpg
+image: images/blog/Day_20.jpg
 author: BarrOff
 tags: ["Raku", "BQN"]
 ---

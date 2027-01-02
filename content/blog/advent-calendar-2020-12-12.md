@@ -3,7 +3,7 @@ title: "Advent Calendar - December 12, 2020"
 date: 2020-12-12T00:00:00+00:00
 description: "Advent Calendar - December 12, 2020."
 type: post
-image: images/blog/2020-12-12.jpg
+image: images/blog/Day_12.jpg
 author: Cheok-Yin Fung
 tags: ["Perl"]
 ---

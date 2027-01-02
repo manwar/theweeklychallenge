@@ -3,7 +3,7 @@ title: "Advent Calendar - December 10, 2022"
 date: 2022-12-10T00:00:00+00:00
 description: "Advent Calendar - December 10, 2022."
 type: post
-image: images/blog/2022-12-10.jpg
+image: images/blog/Day_10.jpg
 author: Bruce Gray
 tags: ["Perl", "Raku", "Python"]
 ---

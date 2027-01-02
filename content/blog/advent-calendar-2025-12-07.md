@@ -3,7 +3,7 @@ title: "Advent Calendar - December 7, 2025"
 date: 2025-12-07T00:00:00+00:00
 description: "Advent Calendar - December 7, 2025."
 type: post
-image: images/blog/2025-12-07.jpg
+image: images/blog/Day_7.jpg
 author: Luca Ferrari
 tags: ["Raku", "Perl", "PostgreSQL"]
 ---

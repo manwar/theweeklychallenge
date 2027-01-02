@@ -3,7 +3,7 @@ title: "Advent Calendar - December 15, 2024"
 date: 2024-12-15T00:00:00+00:00
 description: "Advent Calendar - December 15, 2024."
 type: post
-image: images/blog/2024-12-15.jpg
+image: images/blog/Day_15.jpg
 author: Lance Wicks
 tags: ["Perl"]
 ---

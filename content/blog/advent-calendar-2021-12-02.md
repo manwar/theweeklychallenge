@@ -3,7 +3,7 @@ title: "Advent Calendar - December 2, 2021"
 date: 2021-12-02T00:00:00+00:00
 description: "Advent Calendar - December 2, 2021."
 type: post
-image: images/blog/2021-12-02.jpg
+image: images/blog/Day_2.jpg
 author: Dave Jacoby
 tags: ["Perl"]
 ---

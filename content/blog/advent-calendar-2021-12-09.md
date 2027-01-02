@@ -3,7 +3,7 @@ title: "Advent Calendar - December 9, 2021"
 date: 2021-12-09T00:00:00+00:00
 description: "Advent Calendar - December 9, 2021."
 type: post
-image: images/blog/2021-12-09.jpg
+image: images/blog/Day_9.jpg
 author: Laurent Rosenfeld
 tags: ["Perl","Raku"]
 ---

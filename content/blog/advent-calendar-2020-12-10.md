@@ -3,7 +3,7 @@ title: "Advent Calendar - December 10, 2020"
 date: 2020-12-10T00:00:00+00:00
 description: "Advent Calendar - December 10, 2020."
 type: post
-image: images/blog/2020-12-10.jpg
+image: images/blog/Day_10.jpg
 author: Walt Mankowski
 tags: ["Perl"]
 ---

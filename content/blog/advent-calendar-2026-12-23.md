@@ -3,7 +3,7 @@ title: "Advent Calendar - December 23, 2026"
 date: 2026-12-23T00:00:00+00:00
 description: "Advent Calendar - December 23, 2026."
 type: post
-image: images/blog/2026-12-23.jpg
+image: images/blog/Day_23.jpg
 author: Roger Bell_West
 tags: ["Raku", "PostScript"]
 ---

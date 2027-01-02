@@ -3,7 +3,7 @@ title: "Advent Calendar - December 12, 2024"
 date: 2024-12-12T00:00:00+00:00
 description: "Advent Calendar - December 12, 2024."
 type: post
-image: images/blog/2024-12-12.jpg
+image: images/blog/Day_12.jpg
 author: Ali Moradi
 tags: ["Perl"]
 ---

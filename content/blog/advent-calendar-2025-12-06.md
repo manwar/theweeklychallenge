@@ -3,7 +3,7 @@ title: "Advent Calendar - December 6, 2025"
 date: 2025-12-06T00:00:00+00:00
 description: "Advent Calendar - December 6, 2025."
 type: post
-image: images/blog/2025-12-06.jpg
+image: images/blog/Day_6.jpg
 author: Arne Sommer
 tags: ["Raku"]
 ---

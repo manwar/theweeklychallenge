@@ -3,7 +3,7 @@ title: "Advent Calendar - December 20, 2025"
 date: 2025-12-20T00:00:00+00:00
 description: "Advent Calendar - December 20, 2025."
 type: post
-image: images/blog/2025-12-20.jpg
+image: images/blog/Day_20.jpg
 author: Vinod Kumar K
 tags: ["Perl","Raku"]
 ---

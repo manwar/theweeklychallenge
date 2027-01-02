@@ -3,7 +3,7 @@ title: "Advent Calendar - December 15, 2025"
 date: 2025-12-15T00:00:00+00:00
 description: "Advent Calendar - December 15, 2025."
 type: post
-image: images/blog/2025-12-15.jpg
+image: images/blog/Day_15.jpg
 author: Packy Anderson
 tags: ["Perl","Python","Raku","Elixir"]
 ---

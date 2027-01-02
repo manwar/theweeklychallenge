@@ -3,7 +3,7 @@ title: "Advent Calendar - December 13, 2021"
 date: 2021-12-13T00:00:00+00:00
 description: "Advent Calendar - December 13, 2021."
 type: post
-image: images/blog/2021-12-13.jpg
+image: images/blog/Day_13.jpg
 author: W. Luis Mochan
 tags: ["Perl"]
 ---

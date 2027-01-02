@@ -3,7 +3,7 @@ title: "Advent Calendar - December 15, 2021"
 date: 2021-12-15T00:00:00+00:00
 description: "Advent Calendar - December 15, 2021."
 type: post
-image: images/blog/2021-12-15.jpg
+image: images/blog/Day_15.jpg
 author: Lubos Kolouch
 tags: ["Perl","Python"]
 ---

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 4, 2020"
 date: 2020-12-04T00:00:00+00:00
 description: "Advent Calendar - December 4, 2020."
 type: post
-image: images/blog/2020-12-04.jpg
+image: images/blog/Day_4.jpg
 author: Andrew Shitov
 tags: ["Perl","Raku"]
 ---

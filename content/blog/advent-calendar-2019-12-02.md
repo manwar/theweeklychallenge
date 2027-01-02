@@ -3,7 +3,7 @@ title: "Advent Calendar - December 2, 2019"
 date: 2019-12-02T00:00:00+00:00
 description: "Advent Calendar - December 2, 2019"
 type: post
-image: images/blog/2019-12-02.jpg
+image: images/blog/Day_2.jpg
 author: Dave Jacoby
 tags: ["Perl"]
 ---

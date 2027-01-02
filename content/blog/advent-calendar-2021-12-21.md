@@ -3,7 +3,7 @@ title: "Advent Calendar - December 21, 2021"
 date: 2021-12-21T00:00:00+00:00
 description: "Advent Calendar - December 21, 2021."
 type: post
-image: images/blog/2021-12-21.jpg
+image: images/blog/Day_21.jpg
 author: E. Choroba
 tags: ["Perl"]
 ---

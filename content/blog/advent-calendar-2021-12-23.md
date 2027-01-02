@@ -3,7 +3,7 @@ title: "Advent Calendar - December 23, 2021"
 date: 2021-12-23T00:00:00+00:00
 description: "Advent Calendar - December 23, 2021."
 type: post
-image: images/blog/2021-12-23.jpg
+image: images/blog/Day_23.jpg
 author: Ryan Thompson
 tags: ["Perl","Raku"]
 ---

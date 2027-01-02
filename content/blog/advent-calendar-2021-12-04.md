@@ -3,7 +3,7 @@ title: "Advent Calendar - December 4, 2021"
 date: 2021-12-04T00:00:00+00:00
 description: "Advent Calendar - December 4, 2021."
 type: post
-image: images/blog/2021-12-04.jpg
+image: images/blog/Day_4.jpg
 author: Flavio Poletti
 tags: ["Perl"]
 ---

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 10, 2021"
 date: 2021-12-10T00:00:00+00:00
 description: "Advent Calendar - December 10, 2021."
 type: post
-image: images/blog/2021-12-10.jpg
+image: images/blog/Day_10.jpg
 author: Roger Bell_West
 tags: ["Raku"]
 ---

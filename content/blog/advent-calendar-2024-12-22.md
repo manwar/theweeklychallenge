@@ -3,7 +3,7 @@ title: "Advent Calendar - December 22, 2024"
 date: 2024-12-22T00:00:00+00:00
 description: "Advent Calendar - December 22, 2024."
 type: post
-image: images/blog/2024-12-22.jpg
+image: images/blog/Day_22.jpg
 author: Packy Anderson
 tags: ["Perl", "Raku", "Python", "Elixir"]
 ---

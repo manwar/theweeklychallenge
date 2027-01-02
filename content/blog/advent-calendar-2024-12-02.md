@@ -3,7 +3,7 @@ title: "Advent Calendar - December 2, 2024"
 date: 2024-12-02T00:00:00+00:00
 description: "Advent Calendar - December 2, 2024."
 type: post
-image: images/blog/2024-12-02.jpg
+image: images/blog/Day_2.jpg
 author: Jorg Sommrey
 tags: ["Perl"]
 ---

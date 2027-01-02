@@ -3,7 +3,7 @@ title: "Advent Calendar - December 19, 2026"
 date: 2026-12-19T00:00:00+00:00
 description: "Advent Calendar - December 19, 2026."
 type: post
-image: images/blog/2026-12-19.jpg
+image: images/blog/Day_19.jpg
 author: Adam Russell
 tags: ["Perl"]
 ---

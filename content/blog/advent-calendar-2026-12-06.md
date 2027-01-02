@@ -3,7 +3,7 @@ title: "Advent Calendar - December 6, 2026"
 date: 2026-12-07T00:00:00+00:00
 description: "Advent Calendar - December 6, 2026."
 type: post
-image: images/blog/2026-12-06.jpg
+image: images/blog/Day_6.jpg
 author: Jorg Sommrey
 tags: ["Perl"]
 ---

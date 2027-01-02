@@ -3,7 +3,7 @@ title: "Advent Calendar - December 1, 2026"
 date: 2026-12-01T00:00:00+00:00
 description: "Advent Calendar - December 1, 2026."
 type: post
-image: images/blog/2026-12-01.jpg
+image: images/blog/Day_1.jpg
 author: Jaldhar H. Vyas
 tags: ["Perl", "Raku"]
 ---

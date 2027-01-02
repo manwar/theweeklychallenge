@@ -3,7 +3,7 @@ title: "Advent Calendar - December 14, 2023"
 date: 2023-12-14T00:00:00+00:00
 description: "Advent Calendar - December 14, 2023."
 type: post
-image: images/blog/2023-12-14.jpg
+image: images/blog/Day_14.jpg
 author: Roger Bell_West
 tags: ["Perl", "JavaScript"]
 ---

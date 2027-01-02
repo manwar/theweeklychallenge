@@ -3,7 +3,7 @@ title: "Advent Calendar - December 11, 2022"
 date: 2022-12-11T00:00:00+00:00
 description: "Advent Calendar - December 11, 2022."
 type: post
-image: images/blog/2022-12-11.jpg
+image: images/blog/Day_11.jpg
 author: Flavio Poletti
 tags: ["Perl", "Raku"]
 ---

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 3, 2025"
 date: 2025-12-03T00:00:00+00:00
 description: "Advent Calendar - December 3, 2025."
 type: post
-image: images/blog/2025-12-03.jpg
+image: images/blog/Day_3.jpg
 author: Jorg Sommrey
 tags: ["Perl"]
 ---

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 24, 2021"
 date: 2021-12-24T00:00:00+00:00
 description: "Advent Calendar - December 24, 2021."
 type: post
-image: images/blog/2021-12-24.jpg
+image: images/blog/Day_24.jpg
 author: Flavio Poletti
 tags: ["Perl"]
 ---

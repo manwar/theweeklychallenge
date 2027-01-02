@@ -3,7 +3,7 @@ title: "Advent Calendar - December 25, 2022"
 date: 2022-12-25T00:00:00+00:00
 description: "Advent Calendar - December 25, 2022."
 type: post
-image: images/blog/2022-12-25.jpg
+image: images/blog/Day_25.jpg
 author: Mohammad S Anwar
 tags: ["Perl", "Raku"]
 ---

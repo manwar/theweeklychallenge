@@ -3,7 +3,7 @@ title: "Advent Calendar - December 14, 2026"
 date: 2026-12-14T00:00:00+00:00
 description: "Advent Calendar - December 14, 2026."
 type: post
-image: images/blog/2026-12-14.jpg
+image: images/blog/Day_14.jpg
 author: David Ferrone
 tags: ["Perl"]
 ---

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 24, 2025"
 date: 2025-12-24T00:00:00+00:00
 description: "Advent Calendar - December 24, 2025."
 type: post
-image: images/blog/2025-12-24.jpg
+image: images/blog/Day_24.jpg
 author: Peter Pentchev
 tags: ["Perl"]
 ---

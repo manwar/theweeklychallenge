@@ -3,7 +3,7 @@ title: "Advent Calendar - December 20, 2020"
 date: 2020-12-20T00:00:00+00:00
 description: "Advent Calendar - December 20, 2020."
 type: post
-image: images/blog/2020-12-20.jpg
+image: images/blog/Day_20.jpg
 author: Yozen Hernandez
 tags: ["Perl"]
 ---

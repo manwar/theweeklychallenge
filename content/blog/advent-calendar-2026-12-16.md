@@ -3,7 +3,7 @@ title: "Advent Calendar - December 16, 2026"
 date: 2026-12-16T00:00:00+00:00
 description: "Advent Calendar - December 16, 2026."
 type: post
-image: images/blog/2026-12-16.jpg
+image: images/blog/Day_16.jpg
 author: Ali Moradi
 tags: ["Perl"]
 ---

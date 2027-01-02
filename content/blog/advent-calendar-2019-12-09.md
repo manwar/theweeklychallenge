@@ -3,7 +3,7 @@ title: "Advent Calendar - December 9, 2019"
 date: 2019-12-09T00:00:00+00:00
 description: "Advent Calendar - December 9, 2019"
 type: post
-image: images/blog/2019-12-09.jpg
+image: images/blog/Day_9.jpg
 author: Dave Cross
 tags: ["Perl"]
 ---

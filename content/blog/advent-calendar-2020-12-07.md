@@ -3,7 +3,7 @@ title: "Advent Calendar - December 7, 2020"
 date: 2020-12-07T00:00:00+00:00
 description: "Advent Calendar - December 7, 2020."
 type: post
-image: images/blog/2020-12-07.jpg
+image: images/blog/Day_7.jpg
 author: Javier Luque
 tags: ["Perl","Raku"]
 ---
@@ -88,13 +88,13 @@ sub partition_ip_string {
 
         for my $dot_position (@$combos) {
             my $position =
-            	($dot_position + $offset) + 1;
+                ($dot_position + $offset) + 1;
 
             # Append to the test string;
             $to_test =
-            	(substr $to_test, 0, $position)
-            	. '.' .
-            	(substr $to_test, $position);
+                (substr $to_test, 0, $position)
+                . '.' .
+                (substr $to_test, $position);
 
             # Offset the string
             $offset++;
@@ -150,13 +150,13 @@ sub partition-ip-string (Str $str) {
 
         for (@combo) -> $dot_position {
             my $position =
-            	($dot_position + $offset) + 1;
+                ($dot_position + $offset) + 1;
 
             # Append to the test string;
             $to_test =
-            	$to_test.substr(0, $position)
-            	~ '.' ~
-            	$to_test.substr($position);
+                $to_test.substr(0, $position)
+                ~ '.' ~
+                $to_test.substr($position);
 
             # Offset the string
             $offset++;

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 21, 2026"
 date: 2026-12-21T00:00:00+00:00
 description: "Advent Calendar - December 21, 2026."
 type: post
-image: images/blog/2026-12-21.jpg
+image: images/blog/Day_21.jpg
 author: Abigail
 tags: ["Perl"]
 ---

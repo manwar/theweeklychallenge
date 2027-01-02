@@ -3,7 +3,7 @@ title: "Advent Calendar - December 20, 2019"
 date: 2019-12-20T00:00:00+00:00
 description: "Advent Calendar - December 20, 2019"
 type: post
-image: images/blog/2019-12-20.jpg
+image: images/blog/Day_20.jpg
 author: Roger Bell_West
 tags: ["Perl", "Raku"]
 ---

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 6, 2020"
 date: 2020-12-06T00:00:00+00:00
 description: "Advent Calendar - December 6, 2020."
 type: post
-image: images/blog/2020-12-06.jpg
+image: images/blog/Day_6.jpg
 author: Luca Ferrari
 tags: ["Raku"]
 ---

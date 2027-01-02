@@ -3,7 +3,7 @@ title: "Advent Calendar - December 12, 2023"
 date: 2023-12-12T00:00:00+00:00
 description: "Advent Calendar - December 12, 2023."
 type: post
-image: images/blog/2023-12-12.jpg
+image: images/blog/Day_12.jpg
 author: Simon Green
 tags: ["Perl", "Python"]
 ---

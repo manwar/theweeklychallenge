@@ -3,7 +3,7 @@ title: "Advent Calendar - December 19, 2025"
 date: 2025-12-19T00:00:00+00:00
 description: "Advent Calendar - December 19, 2025."
 type: post
-image: images/blog/2025-12-19.jpg
+image: images/blog/Day_19.jpg
 author: Ryan Thompson
 tags: ["Perl"]
 ---

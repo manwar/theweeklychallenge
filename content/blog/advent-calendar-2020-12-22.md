@@ -3,7 +3,7 @@ title: "Advent Calendar - December 22, 2020"
 date: 2020-12-22T00:00:00+00:00
 description: "Advent Calendar - December 22, 2020."
 type: post
-image: images/blog/2020-12-22.jpg
+image: images/blog/Day_22.jpg
 author: Noud Aldenhoven
 tags: ["Raku"]
 ---

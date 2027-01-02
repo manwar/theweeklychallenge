@@ -3,7 +3,7 @@ title: "Advent Calendar - December 18, 2019"
 date: 2019-12-18T00:00:00+00:00
 description: "Advent Calendar - December 18, 2019"
 type: post
-image: images/blog/2019-12-18.jpg
+image: images/blog/Day_18.jpg
 author: Philippe Bruhat
 tags: ["Perl"]
 ---

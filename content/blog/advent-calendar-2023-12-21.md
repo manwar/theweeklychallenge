@@ -3,7 +3,7 @@ title: "Advent Calendar - December 21, 2023"
 date: 2023-12-21T00:00:00+00:00
 description: "Advent Calendar - December 21, 2023."
 type: post
-image: images/blog/2023-12-21.jpg
+image: images/blog/Day_21.jpg
 author: Yves Orton
 tags: ["Perl"]
 ---

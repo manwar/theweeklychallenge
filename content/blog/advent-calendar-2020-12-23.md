@@ -3,7 +3,7 @@ title: "Advent Calendar - December 23, 2020"
 date: 2020-12-23T00:00:00+00:00
 description: "Advent Calendar - December 23, 2020."
 type: post
-image: images/blog/2020-12-23.jpg
+image: images/blog/Day_23.jpg
 author: James Smith
 tags: ["Perl"]
 ---

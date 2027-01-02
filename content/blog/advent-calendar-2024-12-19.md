@@ -3,7 +3,7 @@ title: "Advent Calendar - December 19, 2024"
 date: 2024-12-19T00:00:00+00:00
 description: "Advent Calendar - December 19, 2024."
 type: post
-image: images/blog/2024-12-19.jpg
+image: images/blog/Day_19.jpg
 author: David Ferrone
 tags: ["Perl"]
 ---

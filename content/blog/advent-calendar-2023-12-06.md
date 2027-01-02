@@ -3,7 +3,7 @@ title: "Advent Calendar - December 6, 2023"
 date: 2023-12-06T00:00:00+00:00
 description: "Advent Calendar - December 6, 2023."
 type: post
-image: images/blog/2023-12-06.jpg
+image: images/blog/Day_6.jpg
 author: Peter Campbell Smith
 tags: ["Perl"]
 ---

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 11, 2021"
 date: 2021-12-11T00:00:00+00:00
 description: "Advent Calendar - December 11, 2021."
 type: post
-image: images/blog/2021-12-11.jpg
+image: images/blog/Day_11.jpg
 author: Adam Russell
 tags: ["Perl"]
 ---

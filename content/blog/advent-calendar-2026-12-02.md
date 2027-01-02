@@ -3,7 +3,7 @@ title: "Advent Calendar - December 2, 2026"
 date: 2026-12-02T00:00:00+00:00
 description: "Advent Calendar - December 2, 2026."
 type: post
-image: images/blog/2026-12-02.jpg
+image: images/blog/Day_2.jpg
 author: Roger Bell_West
 tags: ["Rust", "Raku"]
 ---

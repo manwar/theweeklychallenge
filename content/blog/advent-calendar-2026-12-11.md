@@ -3,7 +3,7 @@ title: "Advent Calendar - December 11, 2026"
 date: 2026-12-11T00:00:00+00:00
 description: "Advent Calendar - December 11, 2026."
 type: post
-image: images/blog/2026-12-11.jpg
+image: images/blog/Day_11.jpg
 author: W. Luis Mochan
 tags: ["Perl"]
 ---

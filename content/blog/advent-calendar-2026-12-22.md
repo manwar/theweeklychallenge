@@ -3,7 +3,7 @@ title: "Advent Calendar - December 22, 2026"
 date: 2026-12-22T00:00:00+00:00
 description: "Advent Calendar - December 22, 2026."
 type: post
-image: images/blog/2026-12-22.jpg
+image: images/blog/Day_22.jpg
 author: Arne Sommer
 tags: ["Raku"]
 ---

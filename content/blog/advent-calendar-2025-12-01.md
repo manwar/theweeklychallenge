@@ -3,7 +3,7 @@ title: "Advent Calendar - December 1, 2025"
 date: 2025-12-01T00:00:00+00:00
 description: "Advent Calendar - December 1, 2025."
 type: post
-image: images/blog/2025-12-01.jpg
+image: images/blog/Day_1.jpg
 author: Ali Moradi
 tags: ["Perl"]
 ---

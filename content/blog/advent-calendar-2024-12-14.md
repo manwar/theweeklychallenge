@@ -3,7 +3,7 @@ title: "Advent Calendar - December 14, 2024"
 date: 2024-12-14T00:00:00+00:00
 description: "Advent Calendar - December 14, 2024."
 type: post
-image: images/blog/2024-12-14.jpg
+image: images/blog/Day_14.jpg
 author: W. Luis Mochan
 tags: ["Perl"]
 ---

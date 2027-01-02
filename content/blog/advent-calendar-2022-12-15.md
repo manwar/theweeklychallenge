@@ -3,7 +3,7 @@ title: "Advent Calendar - December 15, 2022"
 date: 2022-12-15T00:00:00+00:00
 description: "Advent Calendar - December 15, 2022."
 type: post
-image: images/blog/2022-12-15.jpg
+image: images/blog/Day_15.jpg
 author: E. Choroba
 tags: ["Perl"]
 ---

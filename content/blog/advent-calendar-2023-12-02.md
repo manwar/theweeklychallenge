@@ -3,7 +3,7 @@ title: "Advent Calendar - December 2, 2023"
 date: 2023-12-02T00:00:00+00:00
 description: "Advent Calendar - December 2, 2023."
 type: post
-image: images/blog/2023-12-02.jpg
+image: images/blog/Day_2.jpg
 author: Bob Lied
 tags: ["Perl"]
 ---

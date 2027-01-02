@@ -3,7 +3,7 @@ title: "Advent Calendar - December 8, 2025"
 date: 2025-12-08T00:00:00+00:00
 description: "Advent Calendar - December 8, 2025."
 type: post
-image: images/blog/2025-12-08.jpg
+image: images/blog/Day_8.jpg
 author: Jaldhar H. Vyas
 tags: ["Raku", "Perl"]
 ---

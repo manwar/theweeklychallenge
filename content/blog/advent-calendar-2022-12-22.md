@@ -3,7 +3,7 @@ title: "Advent Calendar - December 22, 2022"
 date: 2022-12-22T00:00:00+00:00
 description: "Advent Calendar - December 22, 2022."
 type: post
-image: images/blog/2022-12-22.jpg
+image: images/blog/Day_22.jpg
 author: Lance Wicks
 tags: ["Perl", "Go"]
 ---

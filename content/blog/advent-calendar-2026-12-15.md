@@ -3,7 +3,7 @@ title: "Advent Calendar - December 15, 2026"
 date: 2026-12-15T00:00:00+00:00
 description: "Advent Calendar - December 15, 2026."
 type: post
-image: images/blog/2026-12-15.jpg
+image: images/blog/Day_15.jpg
 author: Simon Green
 tags: ["Perl", "Python"]
 ---

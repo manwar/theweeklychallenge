@@ -3,7 +3,7 @@ title: "Advent Calendar - December 16, 2025"
 date: 2025-12-16T00:00:00+00:00
 description: "Advent Calendar - December 16, 2025."
 type: post
-image: images/blog/2025-12-16.jpg
+image: images/blog/Day_16.jpg
 author: Yitzchak Scott-Thoennes
 tags: ["Perl"]
 ---

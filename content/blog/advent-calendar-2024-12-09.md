@@ -3,7 +3,7 @@ title: "Advent Calendar - December 9, 2024"
 date: 2024-12-09T00:00:00+00:00
 description: "Advent Calendar - December 9, 2024."
 type: post
-image: images/blog/2024-12-09.jpg
+image: images/blog/Day_9.jpg
 author: James Smith
 tags: ["Perl"]
 ---

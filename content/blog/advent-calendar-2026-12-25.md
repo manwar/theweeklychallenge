@@ -3,7 +3,7 @@ title: "Advent Calendar - December 25, 2026"
 date: 2026-12-25T00:00:00+00:00
 description: "Advent Calendar - December 25, 2026."
 type: post
-image: images/blog/2026-12-25.jpg
+image: images/blog/Day_25.jpg
 author: Mohammad Sajid Anwar
 tags: ["Perl", "Raku"]
 ---

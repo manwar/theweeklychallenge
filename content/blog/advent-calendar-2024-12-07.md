@@ -3,7 +3,7 @@ title: "Advent Calendar - December 7, 2024"
 date: 2024-12-07T00:00:00+00:00
 description: "Advent Calendar - December 7, 2024."
 type: post
-image: images/blog/2024-12-07.jpg
+image: images/blog/Day_7.jpg
 author: Roger Bell_West
 tags: ["Raku", "Scala"]
 ---

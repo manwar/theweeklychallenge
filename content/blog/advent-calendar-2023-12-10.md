@@ -3,7 +3,7 @@ title: "Advent Calendar - December 10, 2023"
 date: 2023-12-10T00:00:00+00:00
 description: "Advent Calendar - December 10, 2023."
 type: post
-image: images/blog/2023-12-10.jpg
+image: images/blog/Day_10.jpg
 author: Stephen G Lynn
 tags: ["Perl"]
 ---

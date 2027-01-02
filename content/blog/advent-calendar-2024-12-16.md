@@ -3,7 +3,7 @@ title: "Advent Calendar - December 16, 2024"
 date: 2024-12-16T00:00:00+00:00
 description: "Advent Calendar - December 16, 2024."
 type: post
-image: images/blog/2024-12-16.jpg
+image: images/blog/Day_16.jpg
 author: Ryan Thompson
 tags: ["Perl", "Python"]
 ---

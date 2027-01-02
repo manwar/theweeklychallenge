@@ -3,7 +3,7 @@ title: "Advent Calendar - December 12, 2019"
 date: 2019-12-12T00:00:00+00:00
 description: "Advent Calendar - December 12, 2019"
 type: post
-image: images/blog/2019-12-12.jpg
+image: images/blog/Day_12.jpg
 author: Laurent Rosenfeld
 tags: ["Perl", "Raku"]
 ---

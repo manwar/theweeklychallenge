@@ -3,7 +3,7 @@ title: "Advent Calendar - December 11, 2025"
 date: 2025-12-11T00:00:00+00:00
 description: "Advent Calendar - December 11, 2025."
 type: post
-image: images/blog/2025-12-11.jpg
+image: images/blog/Day_11.jpg
 author: Adam Russell
 tags: ["Perl"]
 ---

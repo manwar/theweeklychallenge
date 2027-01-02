@@ -3,7 +3,7 @@ title: "Advent Calendar - December 4, 2019"
 date: 2019-12-04T00:00:00+00:00
 description: "Advent Calendar - December 4, 2019"
 type: post
-image: images/blog/2019-12-04.jpg
+image: images/blog/Day_4.jpg
 author: E. Choroba
 tags: ["Perl"]
 ---

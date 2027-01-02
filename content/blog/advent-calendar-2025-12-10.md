@@ -3,7 +3,7 @@ title: "Advent Calendar - December 10, 2025"
 date: 2025-12-10T00:00:00+00:00
 description: "Advent Calendar - December 10, 2025."
 type: post
-image: images/blog/2025-12-10.jpg
+image: images/blog/Day_10.jpg
 author: W. Luis Mochan
 tags: ["Perl"]
 ---

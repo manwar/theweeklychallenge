@@ -3,7 +3,7 @@ title: "Advent Calendar - December 17, 2022"
 date: 2022-12-17T00:00:00+00:00
 description: "Advent Calendar - December 17, 2022."
 type: post
-image: images/blog/2022-12-17.jpg
+image: images/blog/Day_17.jpg
 author: Laurent Rosenfeld
 tags: ["Perl", "Raku"]
 ---

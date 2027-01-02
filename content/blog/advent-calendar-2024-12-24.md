@@ -3,7 +3,7 @@ title: "Advent Calendar - December 24, 2024"
 date: 2024-12-24T00:00:00+00:00
 description: "Advent Calendar - December 24, 2024."
 type: post
-image: images/blog/2024-12-24.jpg
+image: images/blog/Day_24.jpg
 author: Jaldhar H. Vyas
 tags: ["Perl", "Raku"]
 ---

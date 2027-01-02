@@ -3,7 +3,7 @@ title: "Advent Calendar - December 14, 2020"
 date: 2020-12-14T00:00:00+00:00
 description: "Advent Calendar - December 14, 2020."
 type: post
-image: images/blog/2020-12-14.jpg
+image: images/blog/Day_14.jpg
 author: Myoungjin Jeon
 tags: ["Perl"]
 ---

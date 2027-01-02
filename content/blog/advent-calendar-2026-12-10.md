@@ -3,7 +3,7 @@ title: "Advent Calendar - December 10, 2026"
 date: 2026-12-10T00:00:00+00:00
 description: "Advent Calendar - December 10, 2026."
 type: post
-image: images/blog/2026-12-10.jpg
+image: images/blog/Day_10.jpg
 author: Reinier Maliepaard
 tags: ["Perl"]
 ---

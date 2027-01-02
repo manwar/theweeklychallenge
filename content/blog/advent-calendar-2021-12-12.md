@@ -3,7 +3,7 @@ title: "Advent Calendar - December 12, 2021"
 date: 2021-12-12T00:00:00+00:00
 description: "Advent Calendar - December 12, 2021."
 type: post
-image: images/blog/2021-12-12.jpg
+image: images/blog/Day_12.jpg
 author: Cheok-Yin Fung
 tags: ["Perl"]
 ---

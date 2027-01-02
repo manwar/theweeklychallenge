@@ -3,7 +3,7 @@ title: "Advent Calendar - December 18, 2024"
 date: 2024-12-18T00:00:00+00:00
 description: "Advent Calendar - December 18, 2024."
 type: post
-image: images/blog/2024-12-18.jpg
+image: images/blog/Day_18.jpg
 author: Cheok-Yin Fung
 tags: ["Perl"]
 ---

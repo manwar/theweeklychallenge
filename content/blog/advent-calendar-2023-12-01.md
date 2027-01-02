@@ -3,7 +3,7 @@ title: "Advent Calendar - December 1, 2023"
 date: 2023-12-01T00:00:00+00:00
 description: "Advent Calendar - December 1, 2023."
 type: post
-image: images/blog/2023-12-01.jpg
+image: images/blog/Day_1.jpg
 author: Laurent Rosenfeld
 tags: ["Perl", "Raku"]
 ---

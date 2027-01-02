@@ -3,7 +3,7 @@ title: "Advent Calendar - December 16, 2022"
 date: 2022-12-16T00:00:00+00:00
 description: "Advent Calendar - December 16, 2022."
 type: post
-image: images/blog/2022-12-16.jpg
+image: images/blog/Day_16.jpg
 author: Jaldhar H. Vyas
 tags: ["Perl", "Raku"]
 ---

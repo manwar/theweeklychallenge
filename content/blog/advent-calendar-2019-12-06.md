@@ -3,7 +3,7 @@ title: "Advent Calendar - December 6, 2019"
 date: 2019-12-06T00:00:00+00:00
 description: "Advent Calendar - December 6, 2019"
 type: post
-image: images/blog/2019-12-06.jpg
+image: images/blog/Day_6.jpg
 author: Arne Sommer
 tags: ["Raku"]
 ---

@@ -3,7 +3,7 @@ title: "Advent Calendar - December 1, 2024"
 date: 2024-12-01T00:00:00+00:00
 description: "Advent Calendar - December 1, 2024."
 type: post
-image: images/blog/2024-12-01.jpg
+image: images/blog/Day_1.jpg
 author: Dave Jacoby
 tags: ["Perl"]
 ---

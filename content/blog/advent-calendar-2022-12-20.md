@@ -3,7 +3,7 @@ title: "Advent Calendar - December 20, 2022"
 date: 2022-12-20T00:00:00+00:00
 description: "Advent Calendar - December 20, 2022."
 type: post
-image: images/blog/2022-12-20.jpg
+image: images/blog/Day_20.jpg
 author: Roger Bell_West
 tags: ["Raku", "JavaScript"]
 ---
