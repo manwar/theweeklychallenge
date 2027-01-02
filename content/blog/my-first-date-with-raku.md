@@ -3,7 +3,7 @@ title: "My first date with Raku"
 date: 2020-02-21T00:00:00+00:00
 description: "How I solved task in Raku."
 type: post
-image: images/blog/perl-loves-raku.png
+image: images/blog/perl-loves-raku.jpg
 author: Mohammad S Anwar
 tags: ["Perl", "Raku"]
 ---

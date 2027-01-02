@@ -3,7 +3,7 @@ title: "Perl Weekly Challenge - Story so far ..."
 date: 2019-06-25T10:00:00+00:00
 description: "Perl Weekly Challenge - Story so far."
 type: post
-image: images/blog/thank-you.png
+image: images/blog/thank-you.jpg
 author: Mohammad S Anwar
 tags: ["Perl", "Raku"]
 ---

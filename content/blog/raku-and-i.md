@@ -3,8 +3,8 @@ title: "Raku and I: Journey begin ..."
 date: 2022-12-20T00:00:00+00:00
 description: "Story about my journey with Raku."
 type: post
-image: images/blog/raku-and-i.png
-author: Mohammad S Anwar
+image: images/blog/raku-and-i.jpg
+author: Mohammad Sajid Anwar
 tags: ["Raku"]
 ---
 
